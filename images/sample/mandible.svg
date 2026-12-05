@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f7f9fc"/>
+  <!-- 下顎骨，左側＝前方 -->
+  <path d="M95 330
+           C150 335 240 340 305 335
+           C318 270 322 180 330 108
+           C352 130 366 180 390 186
+           C410 190 425 160 428 115
+           C415 85 440 68 475 76
+           C505 85 500 110 478 128
+           C462 165 466 260 468 350
+           C470 400 450 438 410 440
+           C340 448 260 480 190 482
+           C140 485 105 492 90 470
+           C78 450 92 440 95 420
+           C100 395 90 360 95 330 Z" fill="#efe3c4" stroke="#8f7b4e" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 下排牙 -->
+  <g fill="#fff" stroke="#8795a8" stroke-width="2.5">
+    <path d="M98 332 L102 288 Q112 280 120 289 L122 334 Z"/>
+    <path d="M124 334 L128 287 Q138 279 146 289 L146 335 Z"/>
+    <path d="M149 335 L152 284 L163 276 L172 290 L172 336 Z"/>
+    <path d="M175 336 L177 295 Q188 280 200 296 L199 337 Z"/>
+    <path d="M202 337 L204 295 Q215 280 227 296 L226 338 Z"/>
+    <path d="M229 338 L230 298 L240 292 L248 300 L256 291 L266 300 L265 337 Z"/>
+    <path d="M268 337 L269 300 L280 293 L289 301 L299 295 L302 336 Z"/>
+  </g>
+  <ellipse cx="174" cy="414" rx="9" ry="7" fill="#4d4128"/>
+  <path d="M325 250 C300 330 250 370 190 385" fill="none" stroke="#c4ae78" stroke-width="4"/>
+  <path d="M96 428 Q72 455 95 475" fill="none" stroke="#8f7b4e" stroke-width="4"/>
+  <g font-family="sans-serif" font-size="22" font-weight="700" fill="#4a5870"><text x="40" y="560">← 前方</text><text x="490" y="560">後方 →</text></g>
+  <text x="20" y="30" font-family="sans-serif" font-size="18" fill="#7a8699">範例示意圖（非實際比例）· 下顎骨左側面</text>
+</svg>
