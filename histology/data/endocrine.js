@@ -1,0 +1,1214 @@
+addBank({
+  "id": "endocrine",
+  "title": "組織學玻片｜內分泌",
+  "updated": "2026-12-08",
+  "questions": [
+    {
+      "id": "en01",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0040.jpg",
+      "marker": {
+        "x": 34.7,
+        "y": 21.6,
+        "from": 200,
+        "region": true
+      },
+      "prompt": "粗箭頭指向的是腦下垂體的哪個區域？",
+      "answers": [
+        "Pars nervosa",
+        "Posterior lobe"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 4
+      }
+    },
+    {
+      "id": "en02",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0040.jpg",
+      "marker": {
+        "x": 44.9,
+        "y": 67.6,
+        "from": 150,
+        "region": true
+      },
+      "prompt": "粗箭頭指向的是腦下垂體的哪個區域？",
+      "answers": [
+        "Pars distalis",
+        "Anterior lobe"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 4
+      }
+    },
+    {
+      "id": "en03",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0046.jpg",
+      "marker": {
+        "guide": [
+          {
+            "d": "M1,63 C18,61 29,61 38,60 S51,40 54,43 S63,31 71,23 S84,9 88,1",
+            "dashed": true
+          },
+          {
+            "d": "M1,66 C19,65 18,80 32,77 S45,81 49,76 S51,70 59,69 S65,56 70,46 S77,22 86,15 S89,7 92,1",
+            "dashed": true
+          }
+        ],
+        "color": "black"
+      },
+      "prompt": "兩條虛線之間是腦下垂體的哪個區域？",
+      "answers": [
+        "Pars intermedia",
+        "Intermediate lobe"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 5
+      }
+    },
+    {
+      "id": "en04",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0050.jpg",
+      "marker": {
+        "outline": "64,48 66,46 69,44.8 72.8,43.4 75.4,44.3 76.8,47 75.8,50 73,52 70,54 66.4,54 64.6,52",
+        "color": "yellow"
+      },
+      "prompt": "虛線圈標示的是腦下垂體中間部的哪個構造？",
+      "answers": [
+        "Follicle",
+        "Cyst",
+        "Follicles",
+        "Cysts",
+        "Pituitary follicle",
+        "Pars intermedia follicle"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 6
+      }
+    },
+    {
+      "id": "en05",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0053.jpg",
+      "marker": {
+        "x": 47.8,
+        "y": 35.7,
+        "from": 40
+      },
+      "prompt": "箭頭指向的是哪一種腦下垂體細胞？",
+      "answers": [
+        "Acidophil",
+        "Acidophils",
+        "Acidophil cell"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 7
+      }
+    },
+    {
+      "id": "en06",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0053.jpg",
+      "marker": {
+        "x": 24.6,
+        "y": 54.5,
+        "from": 135
+      },
+      "prompt": "箭頭指向的是哪一種腦下垂體細胞？",
+      "answers": [
+        "Basophil",
+        "Basophils",
+        "Basophil cell"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 7
+      }
+    },
+    {
+      "id": "en07",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0053.jpg",
+      "marker": {
+        "x": 90.0,
+        "y": 30.3,
+        "from": 90
+      },
+      "prompt": "箭頭指向的是哪一種腦下垂體細胞？",
+      "answers": [
+        "Chromophobe",
+        "Chromophobes",
+        "Chromophobe cell"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 7
+      }
+    },
+    {
+      "id": "en08",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0056.jpg",
+      "marker": {
+        "outline": "65.2,46.3 68,45.3 71.5,45.5 75,47 75.6,49.5 74.5,52 71.5,53.2 68,52.7 65.1,51 64,48.8",
+        "color": "black",
+        "compact": true
+      },
+      "prompt": "虛線圈標示的是神經垂體內的哪個構造？",
+      "answers": [
+        "Herring body",
+        "Herring bodies"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 8
+      }
+    },
+    {
+      "id": "en09",
+      "cat": "Pituitary gland",
+      "img": "images/endocrine/o0057.jpg",
+      "marker": {
+        "x": 19.4,
+        "y": 45.2,
+        "from": 40
+      },
+      "prompt": "箭頭指向的是神經元的哪個部分？",
+      "answers": [
+        "Axon",
+        "Axons"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 8
+      }
+    },
+    {
+      "id": "en10",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0062.jpg",
+      "marker": {
+        "outline": "24,56 27,51 28,47 34,43 42,39 48,39 51,43 52,47 49,51 43,54 36,58 32,61 27,60",
+        "color": "yellow"
+      },
+      "prompt": "虛線圈標示的是哪個腺體？",
+      "answers": [
+        "Parathyroid gland",
+        "Parathyroid"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 9
+      }
+    },
+    {
+      "id": "en11",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0070.jpg",
+      "marker": {
+        "outline": "14,13 25,10 32,12 42,15 51,18 56,27 61,34 61,37 59,42 57,49 57,53 54,57 47,63 39,67 34,66 27,63 20,57 16,51 11,43 10,36 9,29 10,21",
+        "color": "yellow"
+      },
+      "prompt": "虛線只圈住濾泡腔內的物質。這是什麼物質？",
+      "answers": [
+        "Colloid"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 10
+      }
+    },
+    {
+      "id": "en12",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0070.jpg",
+      "marker": {
+        "x": 7.8,
+        "y": 29.0,
+        "from": 340
+      },
+      "prompt": "箭頭指向濾泡壁的哪一種細胞？",
+      "answers": [
+        "Follicular cell",
+        "Follicular cells"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 10
+      }
+    },
+    {
+      "id": "en13",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0073.jpg",
+      "marker": {
+        "x": 52.5,
+        "y": 10.9,
+        "from": 200
+      },
+      "prompt": "箭頭指向的是包覆腺體的哪個構造？",
+      "answers": [
+        "Capsule"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 11
+      }
+    },
+    {
+      "id": "en14",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0073.jpg",
+      "marker": {
+        "outline": "49,36 55,32 60,34 64,39 67,47 66,55 62,62 57,65 51,63 47,58 45,50 46,41",
+        "color": "yellow"
+      },
+      "prompt": "虛線圈標示的是哪個管狀構造？",
+      "answers": [
+        "Vessel",
+        "Blood vessel",
+        "Blood vessels"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 11
+      }
+    },
+    {
+      "id": "en15",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0073.jpg",
+      "marker": {
+        "x": 51.8,
+        "y": 97.7,
+        "from": 330
+      },
+      "prompt": "箭頭指向的是腺體內的哪個結締組織構造？",
+      "answers": [
+        "Septum",
+        "Septa"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 11
+      }
+    },
+    {
+      "id": "en16",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0074.jpg",
+      "marker": {
+        "x": 67.9,
+        "y": 42.8,
+        "from": 270
+      },
+      "prompt": "箭頭指向的是哪一種副甲狀腺細胞？",
+      "answers": [
+        "Oxyphil cell",
+        "Oxyphil cells",
+        "Oxyphil"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 11
+      }
+    },
+    {
+      "id": "en17",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0074.jpg",
+      "marker": {
+        "label": [
+          54.9,
+          74.0
+        ]
+      },
+      "prompt": "定位標記中央是哪一種副甲狀腺細胞？",
+      "answers": [
+        "Chief cell",
+        "Chief cells",
+        "Principal cell"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 11
+      },
+      "note": "PPT 標示的是 Chief cells 所在區域。"
+    },
+    {
+      "id": "en18",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0078.jpg",
+      "marker": {
+        "label": [
+          37.0,
+          10.1
+        ]
+      },
+      "prompt": "定位標記中央是包覆副甲狀腺的哪個構造？",
+      "answers": [
+        "Capsule"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 12
+      },
+      "note": "本圖取自第 12 頁。"
+    },
+    {
+      "id": "en19",
+      "cat": "Thyroid & parathyroid",
+      "img": "images/endocrine/o0081.jpg",
+      "marker": {
+        "x": 58.3,
+        "y": 68.9,
+        "from": 90
+      },
+      "prompt": "箭頭指向的是哪一種甲狀腺細胞？",
+      "answers": [
+        "Parafollicular cell",
+        "Parafollicular cells",
+        "C cell",
+        "C cells"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 13
+      }
+    },
+    {
+      "id": "en20",
+      "cat": "Pineal gland",
+      "img": "images/endocrine/o0084.jpg",
+      "marker": {
+        "outline": "69,56 76,51 87,49 94,50 98,56 98,65 96,73 91,79 82,81 73,78 66,72 63,65 64,60",
+        "color": "yellow"
+      },
+      "prompt": "虛線圈標示的是松果體內的哪種沉積物？",
+      "answers": [
+        "Brain sand",
+        "Corpora arenacea"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 14
+      }
+    },
+    {
+      "id": "en21",
+      "cat": "Pineal gland",
+      "img": "images/endocrine/o0084.jpg",
+      "marker": {
+        "label": [
+          11.7,
+          65.2
+        ]
+      },
+      "prompt": "定位標記中央是什麼管狀構造？",
+      "answers": [
+        "Blood vessel",
+        "Blood vessels"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 14
+      }
+    },
+    {
+      "id": "en22",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0094.jpg",
+      "marker": {
+        "label": [
+          16.1,
+          88.4
+        ]
+      },
+      "prompt": "定位標記中央是哪一種組織？",
+      "answers": [
+        "Adipose tissue",
+        "Adipose",
+        "Fat"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 16
+      }
+    },
+    {
+      "id": "en23",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0097.jpg",
+      "marker": {
+        "label": [
+          11.9,
+          92.1
+        ]
+      },
+      "prompt": "定位標記中央是包覆腺體的哪個構造？",
+      "answers": [
+        "Capsule"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 17
+      }
+    },
+    {
+      "id": "en24",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0097.jpg",
+      "marker": {
+        "guide": [
+          {
+            "d": "M42,77 L42,91 M40.9,79 L42,77 L43.1,79 M40.9,89 L42,91 L43.1,89",
+            "dashed": false
+          }
+        ],
+        "color": "black"
+      },
+      "prompt": "雙向箭頭所跨的範圍是腎上腺皮質的哪一層？",
+      "answers": [
+        "Zona glomerulosa"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 17
+      }
+    },
+    {
+      "id": "en25",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0097.jpg",
+      "marker": {
+        "guide": [
+          {
+            "d": "M42,38 L42,77 M40.9,40 L42,38 L43.1,40 M40.9,75 L42,77 L43.1,75",
+            "dashed": false
+          }
+        ],
+        "color": "black"
+      },
+      "prompt": "雙向箭頭所跨的範圍是腎上腺皮質的哪一層？",
+      "answers": [
+        "Zona fasciculata"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 17
+      }
+    },
+    {
+      "id": "en26",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0097.jpg",
+      "marker": {
+        "guide": [
+          {
+            "d": "M42,16 L42,38 M40.9,18 L42,16 L43.1,18 M40.9,36 L42,38 L43.1,36",
+            "dashed": false
+          }
+        ],
+        "color": "black"
+      },
+      "prompt": "雙向箭頭所跨的範圍是腎上腺皮質的哪一層？",
+      "answers": [
+        "Zona reticularis"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 17
+      }
+    },
+    {
+      "id": "en27",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0097.jpg",
+      "marker": {
+        "x": 61,
+        "y": 12,
+        "from": 0,
+        "region": true
+      },
+      "prompt": "粗箭頭指向的是腎上腺的哪個區域？",
+      "answers": [
+        "Medulla",
+        "Adrenal medulla"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 17
+      }
+    },
+    {
+      "id": "en28",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0100.jpg",
+      "marker": {
+        "x": 73.2,
+        "y": 19.8,
+        "from": 40
+      },
+      "prompt": "箭頭指向的是哪一種血管？",
+      "answers": [
+        "Capillary",
+        "Capillaries"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 18
+      }
+    },
+    {
+      "id": "en29",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0101.jpg",
+      "marker": {
+        "label": [
+          70.3,
+          7.2
+        ]
+      },
+      "prompt": "定位標記中央位於哪一條血管的管腔內？",
+      "answers": [
+        "Medullary vein"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 18
+      }
+    },
+    {
+      "id": "en30",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0101.jpg",
+      "marker": {
+        "x": 56.9,
+        "y": 30.5,
+        "from": 270
+      },
+      "prompt": "箭頭指向的是哪一種肌肉組織？",
+      "answers": [
+        "Smooth muscle"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 18
+      }
+    },
+    {
+      "id": "en31",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0101.jpg",
+      "marker": {
+        "x": 90.4,
+        "y": 35.5,
+        "from": 270
+      },
+      "prompt": "箭頭指向血管腔面的一層細胞。這一層的專有名稱是什麼？",
+      "answers": [
+        "Endothelium"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 18
+      }
+    },
+    {
+      "id": "en32",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0101.jpg",
+      "marker": {
+        "label": [
+          48.7,
+          50.5
+        ]
+      },
+      "prompt": "定位標記中央是哪一種腎上腺髓質細胞？",
+      "answers": [
+        "Chromaffin cell",
+        "Chromaffin cells"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 18
+      }
+    },
+    {
+      "id": "en33",
+      "cat": "Adrenal gland",
+      "img": "images/endocrine/o0101.jpg",
+      "marker": {
+        "x": 16.2,
+        "y": 97.8,
+        "from": 285
+      },
+      "prompt": "箭頭指向的是哪一種細胞內色素？",
+      "answers": [
+        "Lipofuscin",
+        "Lipofuscin pigment",
+        "Lipofuscin pigments"
+      ],
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 18
+      }
+    },
+    {
+      "id": "anki-endocrine-01",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-01.jpg",
+      "prompt": "圖中標示的位置屬於腦下垂體的哪個區域？",
+      "answers": [
+        "Pars distalis",
+        "Anterior lobe",
+        "Anterior lobe of pituitary gland"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 1
+      }
+    },
+    {
+      "id": "anki-endocrine-02",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-02.jpg",
+      "prompt": "圖中標示的位置屬於腦下垂體的哪個區域？",
+      "answers": [
+        "Pars intermedia"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 2
+      }
+    },
+    {
+      "id": "anki-endocrine-03",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-03.jpg",
+      "prompt": "圖中標示的位置屬於腦下垂體的哪個區域？",
+      "answers": [
+        "Pars nervosa",
+        "Posterior lobe",
+        "Posterior lobe of pituitary gland"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 3
+      }
+    },
+    {
+      "id": "anki-endocrine-04",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-04.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Basophil"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 4
+      }
+    },
+    {
+      "id": "anki-endocrine-05",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-05.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Acidophil"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 5
+      }
+    },
+    {
+      "id": "anki-endocrine-06",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-06.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Chromophobe"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 6
+      }
+    },
+    {
+      "id": "anki-endocrine-07",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-07.jpg",
+      "prompt": "圈起的是腦下垂體中間部的哪個構造？",
+      "answers": [
+        "Follicle",
+        "Pituitary follicle",
+        "Pars intermedia follicle"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 7
+      }
+    },
+    {
+      "id": "anki-endocrine-08",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-08.jpg",
+      "prompt": "圖中標示的是哪個構造？",
+      "answers": [
+        "Herring body",
+        "Herring bodies"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 8
+      }
+    },
+    {
+      "id": "anki-endocrine-09",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-09.jpg",
+      "prompt": "圖中標示的是神經元的哪個部分？",
+      "answers": [
+        "Axon"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 9
+      }
+    },
+    {
+      "id": "anki-endocrine-10",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-10.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Pituicytes",
+        "Pituicyte"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 10
+      }
+    },
+    {
+      "id": "anki-endocrine-11",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-11.jpg",
+      "prompt": "圖中標示的是哪個濾泡構造？",
+      "answers": [
+        "Follicle"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 11
+      }
+    },
+    {
+      "id": "anki-endocrine-12",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-12.jpg",
+      "prompt": "箭頭所指的濾泡腔內是什麼物質？",
+      "answers": [
+        "Colloid",
+        "Thyroid colloid"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 12
+      }
+    },
+    {
+      "id": "anki-endocrine-13",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-13.jpg",
+      "prompt": "依序寫出箭頭所指的細胞名稱，以及它排列成的上皮類型。 各答案用逗號分隔。",
+      "answers": [
+        "Follicular cell、Simple cuboidal epithelium"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 13
+      },
+      "answerGroups": [
+        [
+          "Follicular cell",
+          "Follicular cells"
+        ],
+        [
+          "Simple cuboidal epithelium"
+        ]
+      ],
+      "orderedAnswers": true
+    },
+    {
+      "id": "anki-endocrine-14",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-14.jpg",
+      "prompt": "箭頭指向的是哪個腺體？",
+      "answers": [
+        "Parathyroid gland",
+        "Parathyroid"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 14
+      }
+    },
+    {
+      "id": "anki-endocrine-15",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-15.jpg",
+      "prompt": "左側標記附近、由濾泡組成的腺體叫什麼？",
+      "answers": [
+        "Thyroid gland",
+        "Thyroid"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 15
+      }
+    },
+    {
+      "id": "anki-endocrine-16",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-16.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Chief cell"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 16
+      }
+    },
+    {
+      "id": "anki-endocrine-17",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-17.jpg",
+      "prompt": "箭頭指向分隔兩塊腺體組織的哪個結締組織構造？",
+      "answers": [
+        "Capsule"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 17
+      }
+    },
+    {
+      "id": "anki-endocrine-18",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-18.jpg",
+      "prompt": "圖中標示的是哪個構造？",
+      "answers": [
+        "Capsule"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 18
+      }
+    },
+    {
+      "id": "anki-endocrine-19",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-19.jpg",
+      "prompt": "圖中標示的是哪個濾泡構造？",
+      "answers": [
+        "Follicle"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 19
+      }
+    },
+    {
+      "id": "anki-endocrine-20",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-20.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Follicular cell"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 20
+      }
+    },
+    {
+      "id": "anki-endocrine-21",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-21.jpg",
+      "prompt": "圖中標示的是濾泡腔內的哪一種物質？",
+      "answers": [
+        "Colloid",
+        "Thyroid colloid"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 21
+      }
+    },
+    {
+      "id": "anki-endocrine-22",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-22.jpg",
+      "prompt": "箭頭指向的是哪個腺體？",
+      "answers": [
+        "Parathyroid gland",
+        "Parathyroid"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 22
+      }
+    },
+    {
+      "id": "anki-endocrine-23",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-23.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Parafollicular cell",
+        "Parafollicular cells",
+        "C cell",
+        "C cells"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 23
+      }
+    },
+    {
+      "id": "anki-endocrine-24",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-24.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Pinealocyte"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 24
+      }
+    },
+    {
+      "id": "anki-endocrine-25",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-25.jpg",
+      "prompt": "圖中標示的是松果體中的哪種沉積物？",
+      "answers": [
+        "Brain sand",
+        "Corpora arenacea",
+        "Corpus arenaceum"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 25
+      }
+    },
+    {
+      "id": "anki-endocrine-26",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-26.jpg",
+      "prompt": "依圖中 1、2、3 的順序，寫出腎上腺皮質的三層名稱。 各答案用逗號分隔。",
+      "answers": [
+        "Zona glomerulosa、Zona fasciculata、Zona reticularis"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 26
+      },
+      "answerGroups": [
+        [
+          "Zona glomerulosa"
+        ],
+        [
+          "Zona fasciculata"
+        ],
+        [
+          "Zona reticularis"
+        ]
+      ],
+      "orderedAnswers": true
+    },
+    {
+      "id": "anki-endocrine-27",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-27.jpg",
+      "prompt": "圖中標示的是哪個構造？",
+      "answers": [
+        "Capsule"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 27
+      }
+    },
+    {
+      "id": "anki-endocrine-28",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-28.jpg",
+      "prompt": "圖中斜線由外緣延伸至分界線，標示的是腎上腺的哪個區域？",
+      "answers": [
+        "Cortex",
+        "Adrenal cortex"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 28
+      }
+    },
+    {
+      "id": "anki-endocrine-29",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-29.jpg",
+      "prompt": "斜線由分界線向內延伸，標示的是腎上腺的哪個區域？",
+      "answers": [
+        "Medulla",
+        "Adrenal medulla"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 29
+      }
+    },
+    {
+      "id": "anki-endocrine-30",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-30.jpg",
+      "prompt": "依序寫出箭頭指向的腎上腺區域，以及該區的主要細胞。 各答案用逗號分隔。",
+      "answers": [
+        "Medulla、Chromaffin cell"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 30
+      },
+      "answerGroups": [
+        [
+          "Medulla",
+          "Adrenal medulla"
+        ],
+        [
+          "Chromaffin cell",
+          "Chromaffin cells"
+        ]
+      ],
+      "orderedAnswers": true
+    },
+    {
+      "id": "anki-endocrine-31",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-31.jpg",
+      "prompt": "紅線圈出的是腎上腺的哪一條血管？",
+      "answers": [
+        "Medullary vein",
+        "Adrenal medullary vein"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 31
+      }
+    },
+    {
+      "id": "anki-endocrine-32",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-32.jpg",
+      "prompt": "依圖中 1、2 的順序，寫出腎上腺的兩個區域。 各答案用逗號分隔。",
+      "answers": [
+        "Medulla、Cortex"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 32
+      },
+      "answerGroups": [
+        [
+          "Medulla",
+          "Adrenal medulla"
+        ],
+        [
+          "Cortex",
+          "Adrenal cortex"
+        ]
+      ],
+      "orderedAnswers": true
+    },
+    {
+      "id": "anki-endocrine-33",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-33.jpg",
+      "prompt": "依圖中 1、2、3 的順序，寫出腎上腺皮質的三層名稱。 各答案用逗號分隔。",
+      "answers": [
+        "Zona glomerulosa、Zona fasciculata、Zona reticularis"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 33
+      },
+      "answerGroups": [
+        [
+          "Zona glomerulosa"
+        ],
+        [
+          "Zona fasciculata"
+        ],
+        [
+          "Zona reticularis"
+        ]
+      ],
+      "orderedAnswers": true
+    },
+    {
+      "id": "anki-endocrine-34",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-34.jpg",
+      "prompt": "圖中標示的是哪個構造？",
+      "answers": [
+        "Capsule"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 34
+      }
+    },
+    {
+      "id": "anki-endocrine-35",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-35.jpg",
+      "prompt": "腎上腺外側淡染組織中的主要細胞叫什麼？",
+      "answers": [
+        "Adipocyte",
+        "Adipocytes",
+        "Fat cell",
+        "Fat cells"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 35
+      }
+    },
+    {
+      "id": "anki-endocrine-36",
+      "cat": "Anki 補充",
+      "img": "images/anki/endocrine-36.jpg",
+      "prompt": "圖中標示的是哪一種細胞？",
+      "answers": [
+        "Chromaffin cell",
+        "Chromaffin cells"
+      ],
+      "source": {
+        "name": "期末 Anki",
+        "card": 36
+      }
+    }
+  ]
+});
