@@ -69,8 +69,8 @@
   const sampleBanner = '<p class="sample-banner"><b>範例題</b>目前是示範用的題目與手繪示意圖，不代表任何考試範圍。</p>';
 
   function home() {
-    document.title = '牙醫系複習題庫';
-    app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>第三次組織學玻片練習</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button></header>
+    document.title = '組織學三考複習題庫';
+    app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button></header>
       <main class="home">${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
         const w = wrongSet(b).size;
         return `<a class="bank" href="#/${encodeURIComponent(b.id)}"><h2>${esc(b.title)}${b.sample ? '<span class="tag">範例</span>' : ''}</h2>
@@ -81,7 +81,7 @@
   }
 
   function bankPage(bank) {
-    document.title = bank.title + '｜牙醫系複習題庫';
+    document.title = bank.title + '｜組織學三考複習題庫';
     let filter = '全部', term = '', onlyWrong = false, onlyReported = false, showAll = false;
     const reports = ReportBook.create(bank);
     const ankiCount = bank.questions.filter(q => q.source?.card).length;
