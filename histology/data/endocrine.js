@@ -213,13 +213,14 @@ addBank({
       "cat": "Thyroid & parathyroid",
       "img": "images/endocrine/o0070.jpg",
       "marker": {
-        "outline": "14,13 25,10 32,12 42,15 51,18 56,27 61,34 61,37 59,42 57,49 57,53 54,57 47,63 39,67 34,66 27,63 20,57 16,51 11,43 10,36 9,29 10,21",
+        "outline": "20,24 27,19 34,20 43,23 49,28 53,36 52,43 48,50 42,55 35,57 29,54 23,47 19,40 17,33",
         "color": "yellow"
       },
-      "prompt": "虛線只圈住濾泡腔內的物質。這是什麼物質？",
+      "prompt": "虛線圈內是濾泡腔中的哪一種物質？",
       "answers": [
         "Colloid"
       ],
+      "note": "Colloid 是濾泡腔內的膠體。",
       "source": {
         "name": "內分泌 PPT",
         "page": 10
@@ -325,12 +326,11 @@ addBank({
       "cat": "Thyroid & parathyroid",
       "img": "images/endocrine/o0074.jpg",
       "marker": {
-        "label": [
-          54.9,
-          74.0
-        ]
+        "outline": "27.6,75.5 30.7,76.2 31.7,77.3 32,78.9 30.7,80.7 28.1,81.2 25,80.6 23.7,79.2 23.7,77.7 25,76.4",
+        "color": "yellow",
+        "compact": true
       },
-      "prompt": "定位標記中央是哪一種副甲狀腺細胞？",
+      "prompt": "虛線圈內標示的是哪一種副甲狀腺細胞？",
       "answers": [
         "Chief cell",
         "Chief cells",
@@ -340,7 +340,7 @@ addBank({
         "name": "內分泌 PPT",
         "page": 11
       },
-      "note": "PPT 標示的是 Chief cells 所在區域。"
+      "note": "主細胞通常較小，細胞核呈圓形，周圍可見一薄圈細胞質。"
     },
     {
       "id": "en18",
