@@ -25,7 +25,6 @@ nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .bank:hover{border-color:#16365c}
 .bank p{margin:4px 0 0;color:#5a6b84;font-size:15px}
 .bank .wrong-n{color:#b3261e}
-.wrong-controls{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:10px;margin-top:16px}
 footer{text-align:center;color:#7a889c;font-size:13px;padding:30px 20px}
 
 .cards{max-width:1100px;margin:20px auto 40px;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;align-items:start}
@@ -50,7 +49,10 @@ article.is-wrong{border-color:#e6a29c}
 .mark-region{width:min(17%,115px);margin-top:0}
 .mark-outline[data-compact] polygon{stroke-width:2.2px;stroke-dasharray:4px 3px}
 .mark-outline[data-compact] .outline-halo{stroke-width:4px}
-.homehead #randomQuiz{margin-top:11px}
+.home-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:11px}
+.home-actions #clearWrong{background:#f5effa;border-color:#cebedb;color:#33234a}
+.home-actions #clearWrong:disabled{opacity:.82}
+.homehead .wrong-summary{margin:9px 0 0;color:#e5dcec;font-size:.9rem}
 .setup input[name=amount]{display:block;max-width:10rem;margin:5px 0}
 summary{cursor:pointer;padding:4px 0}
 .ans{margin:6px 0 0;font-size:19px;font-weight:700}

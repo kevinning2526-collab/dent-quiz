@@ -70,12 +70,14 @@
 
   function home() {
     document.title = '組織學三考複習題庫';
-    app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button></header>
+    app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p>
+      <div class="home-actions"><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button>
+      <button type="button" id="clearWrong" aria-describedby="wrongSummary">清空全部錯題</button></div>
+      <p id="wrongSummary" class="wrong-summary" role="status"></p></header>
       <main class="home">${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
         return `<a class="bank" href="#/${encodeURIComponent(b.id)}"><h2>${esc(b.title)}${b.sample ? '<span class="tag">範例</span>' : ''}</h2>
           <p class="bank-count">${b.questions.length} 題</p><p>${cats(b).map(esc).join('、')}</p><p class="wrong-n" hidden></p></a>`;
-      }).join('')}</div>
-      <div class="wrong-controls"><span id="wrongSummary" role="status"></span><button type="button" id="clearWrong">清空全部錯題</button></div></main>
+      }).join('')}</div></main>
       <footer>作答紀錄只存在這台裝置的瀏覽器裡</footer>`;
     const badges = $$('.bank .wrong-n');
     const summary = $('#wrongSummary'), clear = $('#clearWrong');
