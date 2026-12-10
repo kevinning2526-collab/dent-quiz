@@ -1,7 +1,7 @@
 addBank({
   "id": "female",
   "title": "組織學玻片｜女性生殖系統",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "questions": [
     {
       "id": "fe01",
@@ -135,19 +135,11 @@ addBank({
       "cat": "卵巢",
       "img": "images/female/ppt-10-0.jpg",
       "marker": {
-        "label": [
-          52.2,
-          48.8
-        ],
-        "guide": [
-          {
-            "d": "M43,38 L47,32 L52,31 L58,33 L62,38 L64,45 L64,52 L61.5,58 L57,63 L51,64.5 L46,62.5 L42,58 L39.5,52 L39.5,46 Z",
-            "dashed": true
-          }
-        ],
-        "color": "yellow"
+        "outline": "45.5,43 49,39 53,38.5 57.5,40.5 60,45 61,49 60,54 57,57.5 53,59 49,58 45.5,55 44,50 44,46",
+        "color": "yellow",
+        "compact": true
       },
-      "prompt": "定位標記中央是卵泡內的哪一種細胞？",
+      "prompt": "虛線圈內標示的是卵泡內的哪一種細胞？",
       "answers": [
         "Oocyte"
       ],
@@ -161,18 +153,11 @@ addBank({
       "cat": "卵巢",
       "img": "images/female/ppt-10-0.jpg",
       "marker": {
-        "x": 44.8,
-        "y": 47,
-        "from": 190,
-        "guide": [
-          {
-            "d": "M43,38 L47,32 L52,31 L58,33 L62,38 L64,45 L64,52 L61.5,58 L57,63 L51,64.5 L46,62.5 L42,58 L39.5,52 L39.5,46 Z",
-            "dashed": true
-          }
-        ],
-        "color": "yellow"
+        "x": 45.8,
+        "y": 40.7,
+        "from": 225
       },
-      "prompt": "箭頭指向的是卵母細胞周圍的哪一層？",
+      "prompt": "箭頭指向的是包覆卵母細胞的哪個構造？",
       "answers": [
         "Zona pellucida"
       ],
@@ -186,16 +171,9 @@ addBank({
       "cat": "卵巢",
       "img": "images/female/ppt-10-0.jpg",
       "marker": {
-        "x": 55.0,
-        "y": 35.0,
-        "from": 25,
-        "guide": [
-          {
-            "d": "M43,38 L47,32 L52,31 L58,33 L62,38 L64,45 L64,52 L61.5,58 L57,63 L51,64.5 L46,62.5 L42,58 L39.5,52 L39.5,46 Z",
-            "dashed": true
-          }
-        ],
-        "color": "yellow"
+        "x": 55,
+        "y": 34,
+        "from": 315
       },
       "prompt": "箭頭指向的是卵母細胞周圍的哪一群細胞？",
       "answers": [
@@ -229,19 +207,11 @@ addBank({
       "cat": "卵巢",
       "img": "images/female/ppt-11-0.jpg",
       "marker": {
-        "label": [
-          45.0,
-          33.0
-        ],
-        "guide": [
-          {
-            "d": "M35,35 L40,30 L47,28 L55,28 L61,31 L66,37 L69,44 L70,53 L67,60 L62,63.5 L54,64 L46,62 L38,59 L35.5,54 L34,46 L34,39 Z",
-            "dashed": true
-          }
-        ],
-        "color": "yellow"
+        "x": 50.5,
+        "y": 32,
+        "from": 267
       },
-      "prompt": "定位標記中央是卵泡壁上的哪一群細胞？",
+      "prompt": "箭頭指向的是卵泡壁上的哪一群細胞？",
       "answers": [
         "Granulosa cells",
         "Granulosa cell",
@@ -297,12 +267,11 @@ addBank({
       "cat": "卵巢",
       "img": "images/female/ppt-12-0.jpg",
       "marker": {
-        "label": [
-          32.1,
-          64.9
-        ]
+        "outline": "30,61.5 32.5,60.5 34.5,62 35,65 34,68 32,69 29.8,67.8 29,65.3",
+        "color": "yellow",
+        "compact": true
       },
-      "prompt": "定位標記中央是卵泡內的哪一種細胞？",
+      "prompt": "虛線圈內標示的是卵泡內的哪一種細胞？",
       "answers": [
         "Oocyte"
       ],
@@ -354,11 +323,11 @@ addBank({
       "marker": {
         "guide": [
           {
-            "d": "M1,22 C7,27 8,36 15,41 S25,46 29,51 S35,66 43,69 S50,75 56,73 S56,61 61,55 S62,44 68,40 S71,31 77,28 S81,24 79,19 S82,8 87,1",
+            "d": "M0,22 C4,28 8,31 9,34 S10,45 17.9,54.2 S24,57 25,59.3 S28,72 29.1,73.7 S34.2,83.4 39.2,81.9 S43.5,81 44,74 S43,64 43.5,62.9 S46.6,54 47.8,49.3 S51,48 53.6,48 S58,39 60.2,34.7 S65,36.4 68.4,35.6 S71.7,28 69,25 S66.8,24 67.2,22.8 S71,7 75.9,0",
             "dashed": true
           },
           {
-            "d": "M0.8,41 C8,44 12,49 15,53 S22,53 23,61 S27,68 27,77 S23,80 26,85 S32,95 30,99",
+            "d": "M0,51.6 C5,57 9,59 14.2,65 S16,72 19,78 S23.8,82 24,86 S23,92 21,94 S20.4,98 20.2,100",
             "dashed": true
           }
         ],
@@ -385,18 +354,18 @@ addBank({
       "marker": {
         "guide": [
           {
-            "d": "M1,22 C7,27 8,36 15,41 S25,46 29,51 S35,66 43,69 S50,75 56,73 S56,61 61,55 S62,44 68,40 S71,31 77,28 S81,24 79,19 S82,8 87,1",
+            "d": "M0,22 C4,28 8,31 9,34 S10,45 17.9,54.2 S24,57 25,59.3 S28,72 29.1,73.7 S34.2,83.4 39.2,81.9 S43.5,81 44,74 S43,64 43.5,62.9 S46.6,54 47.8,49.3 S51,48 53.6,48 S58,39 60.2,34.7 S65,36.4 68.4,35.6 S71.7,28 69,25 S66.8,24 67.2,22.8 S71,7 75.9,0",
             "dashed": true
           },
           {
-            "d": "M0.8,41 C8,44 12,49 15,53 S22,53 23,61 S27,68 27,77 S23,80 26,85 S32,95 30,99",
+            "d": "M0,51.6 C5,57 9,59 14.2,65 S16,72 19,78 S23.8,82 24,86 S23,92 21,94 S20.4,98 20.2,100",
             "dashed": true
           }
         ],
         "color": "yellow",
         "label": [
-          49,
-          71
+          10.6,
+          54.4
         ]
       },
       "prompt": "虛線分隔黃體細胞群。定位標記中央是哪一群細胞？",
@@ -657,12 +626,11 @@ addBank({
       "cat": "子宮",
       "img": "images/female/ppt-28-0.jpg",
       "marker": {
-        "label": [
-          72.0,
-          38.0
-        ]
+        "x": 82,
+        "y": 36,
+        "from": 284
       },
-      "prompt": "定位標記中央是哪一種上皮？",
+      "prompt": "箭頭指向子宮內膜表面的哪一種上皮？",
       "answers": [
         "Simple columnar epithelium",
         "Simple columnar epithelium (ciliated and non-ciliated)"
@@ -741,12 +709,11 @@ addBank({
       "cat": "陰道",
       "img": "images/female/ppt-33-0.jpg",
       "marker": {
-        "label": [
-          22.5,
-          88.5
-        ]
+        "x": 22.8,
+        "y": 88,
+        "from": 158
       },
-      "prompt": "定位標記中央是哪一種上皮？",
+      "prompt": "箭頭指向陰道腔面的哪一種上皮？",
       "answers": [
         "Stratified squamous epithelium",
         "Non-keratinized stratified squamous epithelium"
@@ -945,7 +912,7 @@ addBank({
       "cat": "乳腺",
       "img": "images/female/ppt-40-0.jpg",
       "marker": {
-        "outline": "32,69 36,66 41,65 46,67 50,70 51,75 49,80 45,83 39,84 34,82 30,78 29.5,74",
+        "outline": "28,69 33,65.5 40,62.5 46.5,62.5 51.5,64.5 55,69.5 55.4,75.5 52,81 47.5,85 41.5,88 35,89 30.5,87 27.5,83 26.6,77",
         "color": "yellow"
       },
       "prompt": "虛線圈標示的是哪一種乳腺導管？",
@@ -1083,7 +1050,7 @@ addBank({
       "id": "anki-female-09",
       "cat": "Anki 補充",
       "img": "images/anki/female-reproductive-09.jpg",
-      "prompt": "圖中標示的是腎上腺皮質的哪一層？",
+      "prompt": "紅色箭頭指向的是包覆卵母細胞的哪個構造？",
       "answers": [
         "Zona pellucida"
       ],
@@ -1557,7 +1524,7 @@ addBank({
       "id": "anki-female-39",
       "cat": "Anki 補充",
       "img": "images/anki/female-reproductive-39.jpg",
-      "prompt": "圈起處是上皮和哪種組織交界的位置？請寫出這個交界的名稱。",
+      "prompt": "圈起處是上皮與其下方組織的交界。請寫出這個交界的名稱。",
       "answers": [
         "Epithelial–connective tissue junction",
         "Epithelial-connective tissue junction",
@@ -1573,8 +1540,8 @@ addBank({
     {
       "id": "anki-female-40",
       "cat": "Anki 補充",
-      "img": "images/anki/female-reproductive-40.jpg",
-      "prompt": "箭頭指向哪一種上皮？請寫出是否角化。",
+      "img": "images/anki/female-reproductive-40-study.jpg",
+      "prompt": "紅色箭頭指向的是哪一種上皮？請在英文答案中寫明是否角化。",
       "answers": [
         "Nonkeratinized stratified squamous epithelium",
         "Stratified squamous epithelium (non-keratinized)",
@@ -1584,6 +1551,11 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 40
+      },
+      "marker": {
+        "x": 58,
+        "y": 57,
+        "from": 131
       }
     },
     {

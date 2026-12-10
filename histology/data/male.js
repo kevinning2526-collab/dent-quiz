@@ -388,7 +388,7 @@ addBank({
       "id": "anki-male-28",
       "cat": "輸出小管與副睪",
       "img": "images/anki/male-reproductive-28.jpg",
-      "prompt": "辨認中央具有不規則管腔的管道。",
+      "prompt": "虛線圈標示的是哪一種管道？",
       "answers": [
         "Efferent ductules",
         "Efferent ductule",
@@ -398,6 +398,10 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 28
+      },
+      "marker": {
+        "outline": "17.5,49 19,40 23.2,31.5 29.5,25 36.5,20.5 44.5,21 51.5,24 58,31 61.5,40 63,49 63.5,61 60,70 54.3,76 47,81 38,82.8 30,84 23.4,79 19.5,69 17.8,58",
+        "color": "yellow"
       }
     },
     {
@@ -617,7 +621,7 @@ addBank({
       "id": "anki-male-44",
       "cat": "前列腺",
       "img": "images/anki/male-reproductive-44.jpg",
-      "prompt": "依序寫出這個腺體的名稱，以及腺腔中圓形小體的名稱。 各答案用逗號分隔。",
+      "prompt": "依序寫出這張切片所屬的腺體，以及虛線圈內小體的名稱。各答案用逗號分隔。",
       "answers": [
         "Prostate gland、Prostatic concretion"
       ],
@@ -637,7 +641,12 @@ addBank({
           "Corpus amylaceum"
         ]
       ],
-      "orderedAnswers": true
+      "orderedAnswers": true,
+      "marker": {
+        "outline": "25,31 27.5,27.7 30.5,26.4 34,28.5 36,33 36.8,38 36.3,43 34.4,47 31.6,49 28.4,48.5 25.4,44.6 24.4,39.7 24.4,35.3",
+        "color": "black",
+        "compact": true
+      }
     },
     {
       "id": "anki-male-45",
@@ -721,5 +730,6 @@ addBank({
         "card": 49
       }
     }
-  ]
+  ],
+  "updated": "2026-12-10"
 });

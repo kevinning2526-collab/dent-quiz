@@ -1,7 +1,7 @@
 addBank({
   "id": "endocrine",
   "title": "組織學玻片｜內分泌",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "questions": [
     {
       "id": "en01",
@@ -137,9 +137,9 @@ addBank({
       "cat": "Pituitary gland",
       "img": "images/endocrine/o0053.jpg",
       "marker": {
-        "x": 90.0,
-        "y": 30.3,
-        "from": 90
+        "x": 37.3,
+        "y": 94.3,
+        "from": 330
       },
       "prompt": "箭頭指向的是哪一種腦下垂體細胞？",
       "answers": [
@@ -626,12 +626,11 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0101.jpg",
       "marker": {
-        "label": [
-          48.7,
-          50.5
-        ]
+        "x": 51,
+        "y": 57,
+        "from": 38
       },
-      "prompt": "定位標記中央是哪一種腎上腺髓質細胞？",
+      "prompt": "箭頭指出腎上腺髓質內的一群細胞。這些是什麼細胞？",
       "answers": [
         "Chromaffin cell",
         "Chromaffin cells"
@@ -866,8 +865,8 @@ addBank({
     {
       "id": "anki-endocrine-15",
       "cat": "Anki 補充",
-      "img": "images/anki/endocrine-15.jpg",
-      "prompt": "左側標記附近、由濾泡組成的腺體叫什麼？",
+      "img": "images/anki/endocrine-15-study.jpg",
+      "prompt": "粗箭頭所指、由許多濾泡組成的組織屬於哪個腺體？",
       "answers": [
         "Thyroid gland",
         "Thyroid"
@@ -875,6 +874,12 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 15
+      },
+      "marker": {
+        "x": 65,
+        "y": 42,
+        "from": 330,
+        "region": true
       }
     },
     {
@@ -974,7 +979,7 @@ addBank({
       "id": "anki-endocrine-23",
       "cat": "Anki 補充",
       "img": "images/anki/endocrine-23.jpg",
-      "prompt": "圖中標示的是哪一種細胞？",
+      "prompt": "紅線圈出的細胞群屬於哪一種甲狀腺細胞？",
       "answers": [
         "Parafollicular cell",
         "Parafollicular cells",
@@ -990,7 +995,7 @@ addBank({
       "id": "anki-endocrine-24",
       "cat": "Anki 補充",
       "img": "images/anki/endocrine-24.jpg",
-      "prompt": "圖中標示的是哪一種細胞？",
+      "prompt": "松果體切片中，箭頭所指區域的主要細胞叫什麼？",
       "answers": [
         "Pinealocyte"
       ],
@@ -1183,8 +1188,8 @@ addBank({
     {
       "id": "anki-endocrine-35",
       "cat": "Anki 補充",
-      "img": "images/anki/endocrine-35.jpg",
-      "prompt": "腎上腺外側淡染組織中的主要細胞叫什麼？",
+      "img": "images/anki/endocrine-35-study.jpg",
+      "prompt": "粗箭頭指出腎上腺外側的淡染組織。這種組織的主要細胞叫什麼？",
       "answers": [
         "Adipocyte",
         "Adipocytes",
@@ -1194,13 +1199,19 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 35
+      },
+      "marker": {
+        "x": 25,
+        "y": 95.5,
+        "from": 310,
+        "region": true
       }
     },
     {
       "id": "anki-endocrine-36",
       "cat": "Anki 補充",
       "img": "images/anki/endocrine-36.jpg",
-      "prompt": "圖中標示的是哪一種細胞？",
+      "prompt": "粗箭頭所指的腎上腺髓質區域中，主要的內分泌細胞叫什麼？",
       "answers": [
         "Chromaffin cell",
         "Chromaffin cells"

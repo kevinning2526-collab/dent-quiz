@@ -1,7 +1,7 @@
 addBank({
   "id": "urinary",
   "title": "組織學玻片｜泌尿系統",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "questions": [
     {
       "id": "ur01",
@@ -193,7 +193,7 @@ addBank({
       "cat": "腎臟",
       "img": "images/urinary/ppt-13-2.jpg",
       "marker": {
-        "outline": "59,87 61,84 64,83 67,85 69,88 68,92 66,95 62.5,95.5 59.5,93 58,90",
+        "outline": "57,86 59.5,83 62,81 65,81 68.5,82.5 70,86 70.5,90 69,94 66,97 62.5,98 59,96 56.8,92 56,89",
         "color": "black",
         "compact": true
       },
@@ -288,7 +288,7 @@ addBank({
       "cat": "腎臟",
       "img": "images/urinary/ppt-17-0.jpg",
       "marker": {
-        "outline": "46,44 48.5,42.5 51.5,42.5 54,45 55,49 53,52.5 50,54 47,53 45,50 44.5,47",
+        "outline": "43.8,45 46.5,42 50,41 53.5,42 55.7,45 56,49 54.5,53 51,55.5 47.5,55 44.4,52 43.4,48",
         "color": "yellow",
         "compact": true
       },
@@ -307,8 +307,9 @@ addBank({
       "cat": "腎臟",
       "img": "images/urinary/ppt-17-0.jpg",
       "marker": {
-        "outline": "35.8,71.3 37.1,68.4 39.6,67.1 42,68.1 44.2,71 45.1,74.5 44.3,78.1 41.9,79.6 39.2,79.2 37,76.5",
-        "color": "yellow"
+        "outline": "34.7,70.5 37.1,67.1 39.8,65.8 42.8,66.8 45.1,69.6 46,74 45.6,78 43.3,81 39.7,82 37,79.5 35.2,75.9",
+        "color": "yellow",
+        "compact": true
       },
       "prompt": "虛線圈標示的是腎小管的哪一類區段？",
       "answers": [
@@ -624,9 +625,9 @@ addBank({
       "cat": "尿道",
       "img": "images/urinary/ppt-27-0.jpg",
       "marker": {
-        "x": 85.0,
-        "y": 89.0,
-        "from": 230
+        "x": 83.4,
+        "y": 85.2,
+        "from": 15
       },
       "prompt": "箭頭指向的是哪一種上皮？",
       "answers": [
@@ -802,7 +803,7 @@ addBank({
       "id": "anki-urinary-07",
       "cat": "Anki 補充",
       "img": "images/anki/urinary-07.jpg",
-      "prompt": "圈起的是哪一類腎小管？",
+      "prompt": "紅圈標示的是腎臟的哪一種管道？",
       "answers": [
         "Collecting tubule",
         "Collecting tubules",
@@ -831,7 +832,7 @@ addBank({
       "id": "anki-urinary-09",
       "cat": "Anki 補充",
       "img": "images/anki/urinary-09.jpg",
-      "prompt": "圈起的是哪一類腎小管？",
+      "prompt": "紅圈標示的是腎臟的哪一種管道？",
       "answers": [
         "Collecting tubule",
         "Collecting tubules",
@@ -942,7 +943,7 @@ addBank({
       "id": "anki-urinary-17",
       "cat": "Anki 補充",
       "img": "images/anki/urinary-17.jpg",
-      "prompt": "圈起的是哪一類腎小管？",
+      "prompt": "紅圈標示的是腎臟的哪一種管道？",
       "answers": [
         "Collecting tubule",
         "Collecting tubules",
@@ -985,7 +986,7 @@ addBank({
       "id": "anki-urinary-20",
       "cat": "Anki 補充",
       "img": "images/anki/urinary-20.jpg",
-      "prompt": "星形管腔表面的上皮屬於哪一種類型？",
+      "prompt": "紅色箭頭指向星形管腔表面的哪一種上皮？",
       "answers": [
         "Transitional epithelium",
         "Urothelium"
@@ -993,6 +994,11 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 20
+      },
+      "marker": {
+        "x": 50.1,
+        "y": 64.7,
+        "from": 226
       }
     },
     {
@@ -1025,7 +1031,7 @@ addBank({
       "id": "anki-urinary-23",
       "cat": "Anki 補充",
       "img": "images/anki/urinary-23.jpg",
-      "prompt": "依序寫出這個泌尿器官的名稱，以及管腔表面的上皮類型。 各答案用逗號分隔。",
+      "prompt": "依序寫出整張切片所屬的泌尿器官，以及紅色箭頭指向的上皮類型。各答案用逗號分隔。",
       "answers": [
         "Ureter、Transitional epithelium"
       ],
@@ -1042,13 +1048,18 @@ addBank({
           "Urothelium"
         ]
       ],
-      "orderedAnswers": true
+      "orderedAnswers": true,
+      "marker": {
+        "x": 78.1,
+        "y": 54.8,
+        "from": 69
+      }
     },
     {
       "id": "anki-urinary-24",
       "cat": "Anki 補充",
       "img": "images/anki/urinary-24.jpg",
-      "prompt": "圖中央黏膜皺襞表面的上皮屬於哪一種類型？",
+      "prompt": "紅色箭頭指向膀胱黏膜表面的哪一種上皮？",
       "answers": [
         "Transitional epithelium",
         "Urothelium"
@@ -1056,6 +1067,11 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 24
+      },
+      "marker": {
+        "x": 53,
+        "y": 64.3,
+        "from": 62
       }
     },
     {
