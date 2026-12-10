@@ -72,12 +72,34 @@
     document.title = '組織學三考複習題庫';
     app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button></header>
       <main class="home">${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
-        const w = wrongSet(b).size;
         return `<a class="bank" href="#/${encodeURIComponent(b.id)}"><h2>${esc(b.title)}${b.sample ? '<span class="tag">範例</span>' : ''}</h2>
-          <p class="bank-count">${b.questions.length} 題</p><p>${cats(b).map(esc).join('、')}</p>${w ? `<p class="wrong-n">錯題本 ${w} 題</p>` : ''}</a>`;
-      }).join('')}</div></main>
+          <p class="bank-count">${b.questions.length} 題</p><p>${cats(b).map(esc).join('、')}</p><p class="wrong-n" hidden></p></a>`;
+      }).join('')}</div>
+      <div class="wrong-controls"><span id="wrongSummary" role="status"></span><button type="button" id="clearWrong">清空全部錯題</button></div></main>
       <footer>作答紀錄只存在這台裝置的瀏覽器裡</footer>`;
-    $('#randomQuiz').onclick = randomQuizDialog;
+    const badges = $$('.bank .wrong-n');
+    const summary = $('#wrongSummary'), clear = $('#clearWrong');
+    const refreshWrongSummary = () => {
+      let total = 0;
+      BANKS.forEach((bank, index) => {
+        const count = wrongSet(bank).size;
+        badges[index].hidden = count === 0;
+        badges[index].textContent = `錯題本 ${count} 題`;
+        total += count;
+      });
+      summary.textContent = `錯題本共 ${total} 題`;
+      clear.disabled = total === 0;
+      return total;
+    };
+    clear.onclick = () => {
+      const total = refreshWrongSummary();
+      if (!total || !confirm(`確定要清空這個瀏覽器上四個單元的 ${total} 筆錯題紀錄嗎？`)) return;
+      BANKS.forEach(bank => store.set('wrong:' + bank.id, []));
+      const remaining = refreshWrongSummary();
+      summary.textContent = remaining ? `仍有 ${remaining} 筆錯題未清除` : '已清空全部錯題';
+    };
+    refreshWrongSummary();
+    $('#randomQuiz').onclick = () => randomQuizDialog(refreshWrongSummary);
   }
 
   function bankPage(bank) {
@@ -170,7 +192,7 @@
     return list;
   }
 
-  function randomQuizDialog() {
+  function randomQuizDialog(done) {
     const saved = store.get('randomQuiz', {});
     const d = document.createElement('dialog');
     d.className = 'setup';
@@ -210,7 +232,7 @@
       if (size <= 0 || size > available.length) return update();
       store.set('randomQuiz', {units: selected(), amount: size});
       d.close();
-      Viewer.quiz(null, randomOrder(available).slice(0, size));
+      Viewer.quiz(null, randomOrder(available).slice(0, size), done);
     };
     update();
     d.showModal();

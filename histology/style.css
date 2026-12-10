@@ -25,6 +25,7 @@ nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .bank:hover{border-color:#16365c}
 .bank p{margin:4px 0 0;color:#5a6b84;font-size:15px}
 .bank .wrong-n{color:#b3261e}
+.wrong-controls{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:10px;margin-top:16px}
 footer{text-align:center;color:#7a889c;font-size:13px;padding:30px 20px}
 
 .cards{max-width:1100px;margin:20px auto 40px;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;align-items:start}
