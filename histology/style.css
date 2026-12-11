@@ -110,6 +110,21 @@ summary { cursor: pointer; padding: 4px 0; }
 .item-footer { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 6px 0 0; margin-top: 7px; border-top: 1px solid var(--line); }
 .item-report { min-height: 32px; padding: 4px 0; border: 0; background: transparent; color: var(--brand); font-size: .85rem; }
 .report-n { color: #83401d; font-size: .81rem; }
+.shared-report {
+  width: min(720px, calc(100% - 22px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--surface);
+}
+.shared-report::backdrop { background: #112c29bd; }
+.shared-report header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 13px; }
+.shared-report h3 { margin: 0; font-size: 1rem; }
+.shared-report iframe { display: block; width: 100%; height: min(620px, calc(100dvh - 136px)); border: 0; }
+.shared-report footer { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 5px 13px; }
+.shared-report footer a { color: var(--brand); font-size: .88rem; }
 
 .review-empty { padding-block: 22px; }
 article.is-wrong { border-left: 4px solid #a95540; }

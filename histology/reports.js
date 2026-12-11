@@ -1,5 +1,46 @@
 
 window.ReportBook = (() => {
+  const sharedForm = {
+    url: 'https://docs.google.com/forms/d/e/1FAIpQLSeBKloaBkrSE4zbJoi7mJETpNcTRxvhgbe6VnzvXeYufVnY-g/viewform?usp=pp_url',
+    unitField: 'entry.1215735229',
+    questionField: 'entry.445332744',
+  };
+
+  function sharedReportUrl(config, bank, question) {
+    const url = new URL(config.url);
+    url.searchParams.set(config.unitField, DQ.bankName(bank));
+    url.searchParams.set(config.questionField, question ? String(question.no) : '整個單元');
+    return url;
+  }
+
+  function openShared(config, bank, question, openPrevious) {
+    const url = sharedReportUrl(config, bank, question);
+    const embedded = new URL(url);
+    embedded.searchParams.set('embedded', 'true');
+    const dialog = document.createElement('dialog');
+    dialog.className = 'shared-report';
+    dialog.setAttribute('aria-labelledby', 'shared-report-title');
+    dialog.innerHTML = `<header>
+      <h3 id="shared-report-title"></h3>
+      <button type="button">關閉</button>
+      </header>
+      <iframe title="題庫問題回報表"></iframe>
+      <footer><a target="_blank" rel="noopener">在新分頁開啟回報表</a>
+      ${openPrevious ? '<button type="button" class="report-previous">查看此裝置的舊回報</button>' : ''}</footer>`;
+    const unit = DQ.bankName(bank);
+    dialog.querySelector('h3').textContent = question ? `${unit}第 ${question.no} 題回報` : `${unit} · 回報題庫問題`;
+    dialog.querySelector('iframe').src = embedded.href;
+    dialog.querySelector('a').href = url.href;
+    dialog.querySelector('button').onclick = () => dialog.close();
+    dialog.querySelector('.report-previous')?.addEventListener('click', () => {
+      dialog.close();
+      openPrevious();
+    });
+    dialog.onclose = () => dialog.remove();
+    document.body.append(dialog);
+    dialog.showModal();
+  }
+
   function create(bank) {
     const key = 'dq:reports:' + bank.id;
     let items = [];
@@ -11,23 +52,24 @@ window.ReportBook = (() => {
     const reportedCount = () => new Set(items.map(item => item.question).filter(Boolean)).size;
 
     function open(question, onChange) {
+      const previous = count(question?.id ?? null) ? () => openLocal(question, onChange) : null;
+      openShared(sharedForm, bank, question, previous);
+    }
+
+    function openLocal(question, onChange) {
       const dialog = document.createElement('dialog');
       dialog.className = 'setup report-dialog';
       dialog.innerHTML = `<form>
         <h3></h3>
-        <p class="sub">回報存在這個瀏覽器，可在複習時查看。</p>
-        <label>問題類型 <select name="type"><option>答案有誤</option><option value="箭頭位置">圖片標示位置</option><option>圖片或網頁異常</option><option>其他建議</option></select></label>
-        <label>問題說明 <textarea name="text" rows="4" maxlength="600" required></textarea></label>
+        <p class="sub">這些是先前存在此瀏覽器的回報。</p>
         <div class="report-history"></div>
-        <div class="row"><span class="msg" role="status"></span><button type="button" class="cancel">關閉</button><button type="submit" class="pri">儲存回報</button></div>
+        <div class="row"><span class="msg" role="status"></span><button type="button" class="cancel">關閉</button></div>
       </form>`;
       document.body.append(dialog);
-      const form = dialog.querySelector('form');
       const history = dialog.querySelector('.report-history');
       const msg = dialog.querySelector('.msg');
       const id = question?.id ?? null;
-      dialog.querySelector('h3').textContent = question ? '回報第 ' + question.no + ' 題' : '回報題庫問題';
-      if (!question) form.elements.type.value = '其他建議';
+      dialog.querySelector('h3').textContent = question ? '第 ' + question.no + ' 題舊回報' : '題庫舊回報';
       const render = () => {
         history.replaceChildren();
         for (const item of items.filter(entry => entry.question === id)) {
@@ -53,17 +95,6 @@ window.ReportBook = (() => {
       };
       dialog.querySelector('.cancel').onclick = () => dialog.close();
       dialog.onclose = () => dialog.remove();
-      form.onsubmit = event => {
-        event.preventDefault();
-        const text = form.elements.text.value.trim();
-        if (!text) { msg.textContent = '請輸入問題說明。'; return; }
-        const item = {id: globalThis.crypto?.randomUUID?.() ?? Date.now().toString(36) + Math.random().toString(36).slice(2),
-          question:id, type:form.elements.type.value, text};
-        if (save([...items, item])) {
-          form.elements.text.value = '';
-          msg.textContent = '已儲存';
-        }
-      };
       render();
       dialog.showModal();
     }

@@ -242,13 +242,13 @@
         c.hidden = !((filter === '全部' || q.cat === filter) && text.includes(term) && (!onlyWrong || w.has(q.id)) && (!onlyReported || reports.count(q.id)));
         c.classList.toggle('is-wrong', w.has(q.id));
         const reportsForQuestion = reports.count(q.id);
-        c.querySelector('.report-n').textContent = reportsForQuestion ? `${reportsForQuestion} 筆待確認` : '';
+        c.querySelector('.report-n').textContent = reportsForQuestion ? `${reportsForQuestion} 筆本機舊回報` : '';
       });
       const n = visible().length;
       $('#count').textContent = `顯示 ${n} 題` + (n ? '' : onlyWrong && !w.size ? '（錯題本是空的）' : '（沒有符合的題目）');
       $('#onlyWrong').textContent = `只看錯題（${w.size}）`;
       $('#onlyWrong').classList.toggle('active', onlyWrong);
-      $('#onlyReported').textContent = `有回報的題目（${reports.reportedCount()}）`;
+      $('#onlyReported').textContent = `本機舊回報（${reports.reportedCount()}）`;
       $('#onlyReported').classList.toggle('active', onlyReported);
       $('#immerse').disabled = !n;
     };
