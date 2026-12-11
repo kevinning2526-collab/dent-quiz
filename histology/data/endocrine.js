@@ -97,11 +97,21 @@ addBank({
       "cat": "Pituitary gland",
       "img": "images/endocrine/o0053.jpg",
       "marker": {
-        "x": 47.8,
-        "y": 35.7,
-        "from": 40
+        "pointers": [
+          {
+            "x": 48.1,
+            "y": 35.8,
+            "from": 45
+          },
+          {
+            "x": 7.6,
+            "y": 52.5,
+            "from": 100
+          }
+        ],
+        "color": "yellow"
       },
-      "prompt": "箭頭指向的是哪一種腦下垂體細胞？",
+      "prompt": "兩支短箭頭指向的是哪一類腦下垂體細胞？",
       "answers": [
         "Acidophil",
         "Acidophils",
@@ -117,11 +127,26 @@ addBank({
       "cat": "Pituitary gland",
       "img": "images/endocrine/o0053.jpg",
       "marker": {
-        "x": 24.6,
-        "y": 54.5,
-        "from": 135
+        "pointers": [
+          {
+            "x": 41.1,
+            "y": 17.5,
+            "from": 135
+          },
+          {
+            "x": 24.6,
+            "y": 54.5,
+            "from": 133
+          },
+          {
+            "x": 35.5,
+            "y": 78.7,
+            "from": 227
+          }
+        ],
+        "color": "yellow"
       },
-      "prompt": "箭頭指向的是哪一種腦下垂體細胞？",
+      "prompt": "三支短箭頭指向的是哪一類腦下垂體細胞？",
       "answers": [
         "Basophil",
         "Basophils",
@@ -213,10 +238,10 @@ addBank({
       "cat": "Thyroid & parathyroid",
       "img": "images/endocrine/o0070.jpg",
       "marker": {
-        "outline": "20,24 27,19 34,20 43,23 49,28 53,36 52,43 48,50 42,55 35,57 29,54 23,47 19,40 17,33",
+        "outline": "11.1,18.8 13.5,16.2 17.7,14.2 22.4,13.4 27.2,11.5 30.8,12.8 35.3,14.7 39.4,15.9 43.8,16.6 48.1,18.5 51.1,19.4 53.6,22.7 56.0,27.5 58.0,31.5 58.9,34.8 57.8,38.3 56.6,42.4 55.5,46.4 54.1,51.1 51.4,54.7 48.2,57.6 44.2,60.0 40.9,62.4 37.8,65.2 34.9,65.2 31.9,63.2 28.6,60.2 25.0,58.0 21.6,55.9 18.5,53.1 17.0,51.0 16.6,48.1 14.7,43.4 13.5,40.0 11.5,35.7 10.0,31.3 9.5,26.7 9.6,22.6",
         "color": "yellow"
       },
-      "prompt": "虛線圈內是濾泡腔中的哪一種物質？",
+      "prompt": "虛線圈內的濾泡腔含有哪一種物質？",
       "answers": [
         "Colloid"
       ],
@@ -231,11 +256,26 @@ addBank({
       "cat": "Thyroid & parathyroid",
       "img": "images/endocrine/o0070.jpg",
       "marker": {
-        "x": 7.8,
-        "y": 29.0,
-        "from": 340
+        "pointers": [
+          {
+            "x": 8.2,
+            "y": 29.7,
+            "from": 0
+          },
+          {
+            "x": 37.8,
+            "y": 11.3,
+            "from": 90
+          },
+          {
+            "x": 54.2,
+            "y": 58.2,
+            "from": 218
+          }
+        ],
+        "color": "yellow"
       },
-      "prompt": "箭頭指向濾泡壁的哪一種細胞？",
+      "prompt": "三支短箭頭指向濾泡壁上的哪一類細胞？",
       "answers": [
         "Follicular cell",
         "Follicular cells"
@@ -326,11 +366,26 @@ addBank({
       "cat": "Thyroid & parathyroid",
       "img": "images/endocrine/o0074.jpg",
       "marker": {
-        "outline": "27.6,75.5 30.7,76.2 31.7,77.3 32,78.9 30.7,80.7 28.1,81.2 25,80.6 23.7,79.2 23.7,77.7 25,76.4",
-        "color": "yellow",
-        "compact": true
+        "pointers": [
+          {
+            "x": 25.1,
+            "y": 78.4,
+            "from": 180
+          },
+          {
+            "x": 31.9,
+            "y": 63.0,
+            "from": 170
+          },
+          {
+            "x": 83.6,
+            "y": 71.5,
+            "from": 268
+          }
+        ],
+        "color": "yellow"
       },
-      "prompt": "虛線圈內標示的是哪一種副甲狀腺細胞？",
+      "prompt": "三支短箭頭指向的是哪一類副甲狀腺細胞？",
       "answers": [
         "Chief cell",
         "Chief cells",
@@ -385,12 +440,38 @@ addBank({
     {
       "id": "en20",
       "cat": "Pineal gland",
-      "img": "images/endocrine/o0084.jpg",
+      "img": "images/endocrine/pineal-brain-sand-field.jpg",
       "marker": {
-        "outline": "69,56 76,51 87,49 94,50 98,56 98,65 96,73 91,79 82,81 73,78 66,72 63,65 64,60",
+        "pointers": [
+          {
+            "x": 16.4,
+            "y": 26.3,
+            "from": 132
+          },
+          {
+            "x": 56.6,
+            "y": 39.7,
+            "from": 137
+          },
+          {
+            "x": 48.6,
+            "y": 55.3,
+            "from": 133
+          },
+          {
+            "x": 67.2,
+            "y": 50.3,
+            "from": 159
+          },
+          {
+            "x": 86.2,
+            "y": 62.7,
+            "from": 145
+          }
+        ],
         "color": "yellow"
       },
-      "prompt": "虛線圈標示的是松果體內的哪種沉積物？",
+      "prompt": "短黃箭頭所指的數顆深染顆粒，是松果體內哪一種沉積物？",
       "answers": [
         "Brain sand",
         "Corpora arenacea"
@@ -398,18 +479,24 @@ addBank({
       "source": {
         "name": "內分泌 PPT",
         "page": 14
-      }
+      },
+      "note": "低倍視野可看到腦砂散布在松果體內。腦砂也稱為 corpora arenacea。"
     },
     {
       "id": "en21",
       "cat": "Pineal gland",
       "img": "images/endocrine/o0084.jpg",
       "marker": {
-        "outline": "11.6,62.5 12.8,61.5 14.7,62.1 16.2,64.8 17.7,68.1 18.6,72.3 19.5,76.6 20.2,80.1 19.8,83.8 18.6,86.4 16.6,87.2 14.5,86.1 13.5,83.5 13.6,80.3 14,77.2 12.7,73.6 11.1,69.6 10.8,65.9",
-        "color": "yellow",
-        "compact": true
+        "pointers": [
+          {
+            "x": 16.6,
+            "y": 74.1,
+            "from": 174
+          }
+        ],
+        "color": "yellow"
       },
-      "prompt": "黃色虛線圈標示的是松果體內的哪個管狀構造？",
+      "prompt": "短黃箭頭指向的是松果體內哪一種管狀構造？",
       "answers": [
         "Blood vessel",
         "Blood vessels"
@@ -798,15 +885,20 @@ addBank({
     {
       "id": "anki-endocrine-11",
       "cat": "Anki 補充",
-      "img": "images/anki/endocrine-11.jpg",
-      "prompt": "圖中標示的是哪個濾泡構造？",
+      "img": "images/endocrine/nk-1-a-follicle.jpg",
+      "prompt": "黃色虛線沿外緣圈起的是甲狀腺內哪個完整構造？",
       "answers": [
         "Follicle"
       ],
       "source": {
         "name": "期末 Anki",
         "card": 11
-      }
+      },
+      "marker": {
+        "outline": "7.8,22.8 11.5,17.3 16.4,13.1 22.4,10.4 28.4,9.5 35.3,7.8 40.4,8.3 44.9,11.0 50.5,12.3 56.4,12.9 62.4,14.2 67.5,15.9 72.4,20.3 75.5,27.1 79.3,32.3 82.0,39.3 84.7,44.6 82.4,50.7 80.5,56.2 80.7,61.7 78.2,66.8 74.5,71.9 69.3,75.9 63.6,79.5 58.2,82.0 53.1,85.6 49.3,89.2 45.3,88.2 41.3,84.6 36.9,81.0 30.7,77.6 26.0,75.1 23.3,70.2 20.7,67.0 19.3,64.1 20.0,60.7 19.3,57.9 16.7,55.8 14.2,54.1 11.3,52.0 8.4,47.4 6.7,42.7 5.6,36.8 5.6,30.6",
+        "color": "yellow"
+      },
+      "note": "濾泡包含一圈濾泡細胞及其包圍的腔。以同為 NK-1-a 的老師 PPT 第 10 頁原圖重標。"
     },
     {
       "id": "anki-endocrine-12",
@@ -991,15 +1083,39 @@ addBank({
     {
       "id": "anki-endocrine-24",
       "cat": "Anki 補充",
-      "img": "images/anki/endocrine-24.jpg",
-      "prompt": "松果體切片中，箭頭所指區域的主要細胞叫什麼？",
+      "img": "images/endocrine/o0084.jpg",
+      "prompt": "兩個黃色虛線框標出松果體實質。請用英文寫出框內常見的兩類細胞，順序不限，各答案用逗號分隔。",
       "answers": [
-        "Pinealocyte"
+        "Pinealocytes、Glial cells"
       ],
       "source": {
         "name": "期末 Anki",
         "card": 24
-      }
+      },
+      "marker": {
+        "color": "yellow",
+        "guide": [
+          {
+            "d": "M9,14 H40 V35 H9 Z M49,24 H79 V43 H49 Z",
+            "dashed": true
+          }
+        ]
+      },
+      "answerGroups": [
+        [
+          "Pinealocytes",
+          "Pinealocyte"
+        ],
+        [
+          "Glial cells",
+          "Glial cell",
+          "Glia",
+          "Neuroglia",
+          "Interstitial glial cells"
+        ]
+      ],
+      "orderedAnswers": false,
+      "note": "依老師在虛擬玻片上的標示，以虛線框出含兩類細胞的實質區域。原題來自期末 Anki 第 24 張，底圖取自內分泌 PPT 第 14 頁。"
     },
     {
       "id": "anki-endocrine-25",

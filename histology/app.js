@@ -56,6 +56,11 @@
       const offset = m.region ? 'translateY(-50%) ' : '';
       marker += `<span class="${cls}" style="left:${+m.x}%;top:${+m.y}%;transform:${offset}rotate(${+m.from || 0}deg)" aria-hidden="true"><svg viewBox="0 0 48 20"><path d="${pointer}"/></svg></span>`;
     }
+    if (m?.pointers) {
+      marker += m.pointers.map(({x, y, from}) =>
+        `<span class="mark mark-fine" data-color="${esc(m.color || 'yellow')}" style="left:${+x}%;top:${+y}%;transform:translateY(-50%) rotate(${+from || 0}deg)" aria-hidden="true"><svg viewBox="0 0 48 20"><path d="M0 10 L16 2 V7.5 H48 V12.5 H16 V18 Z"/></svg></span>`
+      ).join('');
+    }
     if (m?.label) {
       const corners = 'M8 3H3V8 M18 3H23V8 M23 18V23H18 M8 23H3V18';
       marker += `<svg class="mark-label" style="left:${+m.label[0]}%;top:${+m.label[1]}%" viewBox="0 0 26 26" aria-hidden="true"><path class="target-halo" d="${corners}"/><path d="${corners}"/></svg>`;
