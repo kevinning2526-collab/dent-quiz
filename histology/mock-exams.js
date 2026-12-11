@@ -102,12 +102,13 @@ window.MockExams = (() => {
 
       function finish(reason) {
         if (attempt.submitted !== null) return;
-        attempt.submitted = reason;
-        saveAttempt(number, attempt);
         questions.forEach((q, index) => {
           const value = attempt.answers[index].trim();
           if (value) DQ.setWrong(DQ.bankFor(q), q, !Viewer.isCorrect(q, value));
+          else if (reason === 'timeout') DQ.recordResult(DQ.bankFor(q), q, 'unanswered');
         });
+        attempt.submitted = reason;
+        saveAttempt(number, attempt);
         reset();
         showQuestions();
         app.querySelector('#mock-result-title').focus({ preventScroll: true });
@@ -149,7 +150,7 @@ window.MockExams = (() => {
     function showIntro(resume = false) {
       app.innerHTML = header + `<main class="mock-paper"><section class="mock-result">
         <p>四個單元混合出題，每題 ${pointsPerQuestion} 分。開始後往下滑可查看全部 ${questions.length} 題。</p>
-        <p>按開始即倒數 ${minutes} 分鐘。時間到會自動交卷並顯示分數。</p>
+        <p>按開始即倒數 ${minutes} 分鐘。時間到會自動交卷並顯示分數，未作答的題目會加入錯題庫。</p>
         ${resume ? '<p>先前的答案已保留，按開始後可以繼續作答。</p>' : ''}
         <button type="button" class="pri" id="mock-start">開始考試</button>
       </section></main>`;
@@ -168,7 +169,8 @@ window.MockExams = (() => {
       <main class="mock-index wrap"><section>
         <h2>計時考卷 · 每份 ${minutes} 分鐘</h2>
         <div class="mock-list">${MOCK_EXAM_QUESTIONS.map((_, index) => index + 1)
-          .map(number => `<a class="mock-option" href="#/mock/${number}">第 ${number} 份</a>`).join('')}</div>
+          .map(number => `<a class="mock-option" href="#/mock/${number}" aria-label="第 ${number} 份">
+            <span>第 ${number} 份</span><span aria-hidden="true">↗</span></a>`).join('')}</div>
       </section></main>`;
   }
 

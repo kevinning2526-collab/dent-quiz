@@ -24,14 +24,14 @@
     const saved = store.get('wrong:' + bank.id, []);
     return new Map(Array.isArray(saved) ? saved.map(id => [id, 'review']) : Object.entries(saved));
   }
-  const wrongSet = bank => new Set([...wrongHistory(bank)].filter(([, status]) => status === 'review').map(([id]) => id));
-  const setWrong = (bank, q, isWrong) => {
+  const wrongSet = bank => new Set([...wrongHistory(bank)].filter(([, status]) => status !== 'mastered').map(([id]) => id));
+  const recordResult = (bank, q, updated) => {
     const history = wrongHistory(bank);
-    const updated = isWrong ? 'review' : 'mastered';
-    if (history.get(q.id) === updated || (!isWrong && !history.has(q.id))) return;
+    if (history.get(q.id) === updated || (updated === 'mastered' && !history.has(q.id))) return;
     history.set(q.id, updated);
     store.set('wrong:' + bank.id, Object.fromEntries(history));
   };
+  const setWrong = (bank, q, isWrong) => recordResult(bank, q, isWrong ? 'review' : 'mastered');
   const cats = bank => [...new Set(bank.questions.map(q => q.cat))];
 
   // 一張圖與定位標記
@@ -70,22 +70,36 @@
     (q.source?.card ? `<p class="source">${esc(q.source.name)} · 本系統第 ${esc(q.source.card)} 張</p>` :
       q.source ? `<p class="source">老師教材 · ${esc(q.source.name)} 第 ${esc(q.source.page)} 頁</p>` : '');
 
-  window.DQ = { $, $$, esc, pic, answerHtml, setWrong, bankFor, bankName };
+  window.DQ = { $, $$, esc, pic, answerHtml, setWrong, recordResult, bankFor, bankName };
 
   const sampleBanner = '<p class="sample-banner"><b>範例題</b>目前是示範用的題目與手繪示意圖，不代表任何考試範圍。</p>';
 
   function home() {
     document.title = '組織學三考複習題庫';
-    app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p>
+    const totalQuestions = BANKS.reduce((total, bank) => total + bank.questions.length, 0);
+    app.innerHTML = `<header class="home-mast"><div class="wrap">
+      <span class="home-brand">牙醫系組織學</span><span>${totalQuestions} 題 · ${BANKS.length} 個單元</span>
+    </div></header>
+    <main class="home">
+      <section class="homehead" aria-labelledby="home-title">
+      <div class="home-intro"><h1 id="home-title">組織學三考<br>複習題庫</h1><p class="sub">看玻片辨認構造，練習用英文作答。</p>
       <div class="home-actions"><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button>
       <a class="mock-link" href="#/mock">全範圍模擬考</a>
       <a class="review-link" href="#/wrong">錯題庫</a>
       <button type="button" id="clearWrong" aria-describedby="wrongSummary">清空全部錯題</button></div>
-      <p id="wrongSummary" class="wrong-summary" role="status"></p></header>
-      <main class="home">${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
-        return `<a class="bank" href="#/${encodeURIComponent(b.id)}"><h2>${esc(b.title)}${b.sample ? '<span class="tag">範例</span>' : ''}</h2>
-          <p class="bank-count">${b.questions.length} 題</p><p>${cats(b).map(esc).join('、')}</p><p class="wrong-n" hidden></p></a>`;
-      }).join('')}</div></main>
+      <p id="wrongSummary" class="wrong-summary" role="status"></p></div>
+      <figure class="home-slide"><img src="images/female/ppt-10-0.jpg" alt="卵巢切片中的初級卵泡" fetchpriority="high"><figcaption>卵巢切片 · 初級卵泡</figcaption></figure>
+      </section>
+      <section class="home-banks" aria-labelledby="banks-title">
+        <h2 id="banks-title">分單元複習</h2>
+        ${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
+        const image = b.questions[0]?.imgs[0];
+        return `<a class="bank" href="#/${encodeURIComponent(b.id)}">
+          ${image ? `<img class="bank-thumb" src="${esc(image)}" alt="" loading="lazy">` : ''}
+          <div class="bank-copy"><h3>${esc(bankName(b))}${b.sample ? '<span class="tag">範例</span>' : ''}</h3>
+          <p class="bank-count">${b.questions.length} 題</p><p class="bank-cats">${cats(b).map(esc).join('、')}</p><p class="wrong-n" hidden></p></div>
+          <span class="bank-arrow" aria-hidden="true">↗</span></a>`;
+      }).join('')}</div></section></main>
       <footer>作答紀錄只存在這台裝置的瀏覽器裡</footer>`;
     const badges = $$('.bank .wrong-n');
     const summary = $('#wrongSummary'), clear = $('#clearWrong');
@@ -93,7 +107,7 @@
       let total = 0, mastered = 0;
       BANKS.forEach((bank, index) => {
         const history = wrongHistory(bank);
-        const count = [...history.values()].filter(status => status === 'review').length;
+        const count = [...history.values()].filter(status => status !== 'mastered').length;
         badges[index].hidden = count === 0;
         badges[index].textContent = `錯題本 ${count} 題`;
         total += history.size;
@@ -122,6 +136,7 @@
       <div class="bank-tools">
         <button type="button" data-review-filter="all"></button>
         <button type="button" data-review-filter="review"></button>
+        <button type="button" data-review-filter="unanswered"></button>
         <button type="button" data-review-filter="mastered"></button>
         <button type="button" class="pri" id="retryWrong">重練待複習</button>
       </div></header>
@@ -137,13 +152,21 @@
         const history = wrongHistory(bank);
         return bank.questions.filter(q => history.has(q.id)).map(q => ({ q, status: history.get(q.id) }));
       });
-      const pending = entries.filter(entry => entry.status === 'review');
+      const pending = entries.filter(entry => entry.status !== 'mastered');
+      const unanswered = pending.filter(entry => entry.status === 'unanswered');
       const learned = entries.filter(entry => entry.status === 'mastered');
-      const shown = filter === 'review' ? pending : filter === 'mastered' ? learned : [...pending, ...learned];
-      const counts = [entries.length, pending.length, learned.length];
-      filters.forEach((button, index) => {
-        const active = filter === button.dataset.reviewFilter;
-        button.textContent = `${['全部', '待複習', '已學會'][index]}（${counts[index]}）`;
+      const views = {
+        all: ['全部', [...pending, ...learned]],
+        review: ['待複習', pending],
+        unanswered: ['未作答', unanswered],
+        mastered: ['已學會', learned],
+      };
+      const [, shown] = views[filter];
+      filters.forEach(button => {
+        const key = button.dataset.reviewFilter;
+        const active = filter === key;
+        const [label, questions] = views[key];
+        button.textContent = `${label}（${questions.length}）`;
         button.classList.toggle('active', active);
         button.setAttribute('aria-pressed', String(active));
       });
@@ -151,9 +174,9 @@
       retry.onclick = () => Viewer.quiz(null, randomOrder(pending.map(entry => entry.q)), refresh);
       empty.hidden = !!shown.length;
       empty.textContent = !entries.length ? '測驗答錯的題目會出現在這裡。'
-        : filter === 'mastered' ? '目前沒有標為已學會的題目。' : '目前沒有待複習的題目。';
-      cards.innerHTML = shown.map(({ q, status }, index) => `<article data-id="${esc(q.id)}" class="${status === 'mastered' ? 'is-mastered' : 'is-wrong'}">
-        <h2><span class="qid">${q.no}</span> ${esc(bankName(bankFor(q)))} <span class="review-status">${status === 'mastered' ? '已學會' : '待複習'}</span></h2>
+        : `目前沒有${views[filter][0]}的題目。`;
+      cards.innerHTML = shown.map(({ q, status }, index) => `<article data-id="${esc(q.id)}" data-review-status="${status}" class="${status === 'mastered' ? 'is-mastered' : 'is-wrong'}">
+        <h2><span class="qid">${q.no}</span> ${esc(bankName(bankFor(q)))} <span class="review-status">${views[status][0]}</span></h2>
         <p class="prompt">${esc(q.prompt || '')}</p>
         ${q.imgs.map((_, k) => `<button type="button" class="picbtn" data-k="${k}" data-entry="${index}" aria-label="放大圖片">${pic(q, k)}</button>`).join('')}
         <details><summary>答案</summary>${answerHtml(q)}</details>
