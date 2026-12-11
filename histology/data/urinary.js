@@ -83,12 +83,12 @@ addBank({
       "cat": "腎臟",
       "img": "images/urinary/ppt-8-0.jpg",
       "marker": {
-        "label": [
-          53.0,
-          80.0
-        ]
+        "x": 55,
+        "y": 80,
+        "from": 262,
+        "region": true
       },
-      "prompt": "定位標記中央是哪一類腎血管？",
+      "prompt": "粗箭頭指向腎皮質與髓質交界處的哪一類血管？",
       "answers": [
         "Arcuate vessels",
         "Arcuate vessel"

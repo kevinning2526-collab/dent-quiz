@@ -347,12 +347,11 @@ addBank({
       "cat": "Thyroid & parathyroid",
       "img": "images/endocrine/o0078.jpg",
       "marker": {
-        "label": [
-          37.0,
-          10.1
-        ]
+        "x": 37,
+        "y": 10.1,
+        "from": 192
       },
-      "prompt": "定位標記中央是包覆副甲狀腺的哪個構造？",
+      "prompt": "箭頭指向包覆副甲狀腺的哪個構造？",
       "answers": [
         "Capsule"
       ],
@@ -406,12 +405,11 @@ addBank({
       "cat": "Pineal gland",
       "img": "images/endocrine/o0084.jpg",
       "marker": {
-        "label": [
-          11.7,
-          65.2
-        ]
+        "outline": "11.6,62.5 12.8,61.5 14.7,62.1 16.2,64.8 17.7,68.1 18.6,72.3 19.5,76.6 20.2,80.1 19.8,83.8 18.6,86.4 16.6,87.2 14.5,86.1 13.5,83.5 13.6,80.3 14,77.2 12.7,73.6 11.1,69.6 10.8,65.9",
+        "color": "yellow",
+        "compact": true
       },
-      "prompt": "定位標記中央是什麼管狀構造？",
+      "prompt": "黃色虛線圈標示的是松果體內的哪個管狀構造？",
       "answers": [
         "Blood vessel",
         "Blood vessels"
@@ -426,12 +424,12 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0094.jpg",
       "marker": {
-        "label": [
-          16.1,
-          88.4
-        ]
+        "x": 30,
+        "y": 92,
+        "from": 7,
+        "region": true
       },
-      "prompt": "定位標記中央是哪一種組織？",
+      "prompt": "粗箭頭指向腎上腺外側的哪一種組織？",
       "answers": [
         "Adipose tissue",
         "Adipose",
@@ -447,12 +445,11 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0097.jpg",
       "marker": {
-        "label": [
-          11.9,
-          92.1
-        ]
+        "x": 11.9,
+        "y": 92.1,
+        "from": 218
       },
-      "prompt": "定位標記中央是包覆腺體的哪個構造？",
+      "prompt": "箭頭指向包覆腎上腺的哪個構造？",
       "answers": [
         "Capsule"
       ],
@@ -571,12 +568,12 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0101.jpg",
       "marker": {
-        "label": [
-          70.3,
-          7.2
-        ]
+        "x": 72,
+        "y": 19,
+        "from": 331,
+        "region": true
       },
-      "prompt": "定位標記中央位於哪一條血管的管腔內？",
+      "prompt": "粗箭頭指向腎上腺髓質中哪一條血管的管腔？",
       "answers": [
         "Medullary vein"
       ],

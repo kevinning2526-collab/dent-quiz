@@ -643,14 +643,12 @@ addBank({
     {
       "id": "fe34",
       "cat": "子宮頸",
-      "img": "images/female/ppt-30-0.jpg",
+      "img": "images/female/ppt-30-cyst.jpg",
       "marker": {
-        "label": [
-          71.7,
-          9.8
-        ]
+        "outline": "58.4,41.4 62.5,40.6 66.3,42.8 69.2,46.7 71.2,52.5 71.6,58.3 70.6,64.2 67.9,70.3 64.2,75.0 60.2,76.9 55.7,76.4 51.3,74.2 49.3,70.8 49.7,66.4 50.5,61.7 50.1,55.8 51.3,51.1 54.2,45.8",
+        "color": "black"
       },
-      "prompt": "定位標記中央是子宮頸的哪一種囊腫？",
+      "prompt": "虛線圈標示的是子宮頸的哪一種囊腫？",
       "answers": [
         "Nabothian cyst",
         "Nobothian cyst"
@@ -875,9 +873,9 @@ addBank({
       "cat": "乳腺",
       "img": "images/female/ppt-39-0.jpg",
       "marker": {
-        "x": 34.9,
-        "y": 19.5,
-        "from": 210
+        "x": 33.7,
+        "y": 19.9,
+        "from": 218
       },
       "prompt": "箭頭指向的是哪一種乳腺細胞？",
       "answers": [
@@ -1078,8 +1076,8 @@ addBank({
     {
       "id": "anki-female-11",
       "cat": "Anki 補充",
-      "img": "images/anki/female-reproductive-11.jpg",
-      "prompt": "標記圈起的是卵泡內的哪一種細胞？",
+      "img": "images/female/ppt-10-oocyte-detail.jpg",
+      "prompt": "黃色虛線圈標示的是卵泡內的哪一種細胞？",
       "answers": [
         "Oocyte",
         "Oocytes"
@@ -1087,7 +1085,13 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 11
-      }
+      },
+      "marker": {
+        "outline": "32.2,41.9 40.5,34.6 50.0,33.7 60.8,37.3 66.7,45.5 69.1,52.8 66.7,61.8 59.6,68.2 50.0,70.9 40.5,69.1 32.2,63.7 28.6,54.6 28.6,47.3",
+        "color": "yellow",
+        "compact": true
+      },
+      "note": "原題來自期末 Anki 第 11 張。改用老師 PPT 第 10 頁原圖，虛線沿整顆卵母細胞外緣。"
     },
     {
       "id": "anki-female-12",
@@ -1135,7 +1139,7 @@ addBank({
     {
       "id": "anki-female-15",
       "cat": "Anki 補充",
-      "img": "images/anki/female-reproductive-15.jpg",
+      "img": "images/female/ppt-12-0.jpg",
       "prompt": "箭頭所指、緊貼卵母細胞外圍的細胞層叫什麼？",
       "answers": [
         "Corona radiata"
@@ -1143,7 +1147,13 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 15
-      }
+      },
+      "marker": {
+        "x": 34.4,
+        "y": 61.1,
+        "from": 311
+      },
+      "note": "原題來自期末 Anki 第 15 張。箭頭位置依老師 PPT 第 12 頁的標示。"
     },
     {
       "id": "anki-female-16",
