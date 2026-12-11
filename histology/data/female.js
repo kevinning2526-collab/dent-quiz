@@ -1,7 +1,7 @@
 addBank({
   "id": "female",
   "title": "組織學玻片｜女性生殖系統",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "questions": [
     {
       "id": "fe01",
@@ -1669,6 +1669,88 @@ addBank({
         ]
       ],
       "orderedAnswers": true
+    },
+    {
+      "id": "female-organ-ovary",
+      "cat": "整張玻片辨識",
+      "img": "images/female/ppt-12-0.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個器官。",
+      "answers": [
+        "Ovary",
+        "Ovaries"
+      ],
+      "note": "大型卵泡腔、周圍的顆粒細胞層，以及卵泡中的卵母細胞是辨識依據。",
+      "source": {
+        "name": "女性生殖系統 PPT",
+        "page": 12
+      }
+    },
+    {
+      "id": "female-organ-uterine-tube",
+      "cat": "整張玻片辨識",
+      "img": "images/female/ppt-20-0.jpg",
+      "prompt": "根據整張橫切玻片，寫出這是哪一條管道。",
+      "answers": [
+        "Uterine tube",
+        "Fallopian tube",
+        "Oviduct",
+        "Uterine (Fallopian) tube"
+      ],
+      "note": "管腔內可見細長而分枝的黏膜皺褶，外圍有平滑肌層。",
+      "source": {
+        "name": "女性生殖系統 PPT",
+        "page": 20
+      }
+    },
+    {
+      "id": "female-organ-uterus",
+      "cat": "整張玻片辨識",
+      "img": "images/female/ppt-24-0.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個器官。",
+      "answers": [
+        "Uterus",
+        "Uterine corpus",
+        "Body of uterus",
+        "Uterine body",
+        "Womb"
+      ],
+      "note": "含子宮腺的內膜下方是厚的平滑肌層。",
+      "source": {
+        "name": "女性生殖系統 PPT",
+        "page": 24
+      }
+    },
+    {
+      "id": "female-organ-vagina",
+      "cat": "整張玻片辨識",
+      "img": "images/female/ppt-33-0.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個器官。",
+      "answers": [
+        "Vagina",
+        "Vaginal wall"
+      ],
+      "note": "腔面可見厚的非角化複層鱗狀上皮，黏膜內缺乏腺體，下方為結締組織和肌層。",
+      "source": {
+        "name": "女性生殖系統 PPT",
+        "page": 33
+      }
+    },
+    {
+      "id": "female-organ-mammary",
+      "cat": "整張玻片辨識",
+      "img": "images/female/ppt-38-0.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個腺體。",
+      "answers": [
+        "Mammary gland",
+        "Mammary glands",
+        "Breast",
+        "Breast tissue"
+      ],
+      "note": "可見群集成小葉的腺體，以及穿行於結締組織中的較大導管。",
+      "source": {
+        "name": "女性生殖系統 PPT",
+        "page": 38
+      }
     }
   ]
 });

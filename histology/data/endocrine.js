@@ -1,7 +1,7 @@
 addBank({
   "id": "endocrine",
   "title": "組織學玻片｜內分泌",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "questions": [
     {
       "id": "en01",
@@ -1219,6 +1219,85 @@ addBank({
       "source": {
         "name": "期末 Anki",
         "card": 36
+      }
+    },
+    {
+      "id": "endocrine-organ-pituitary",
+      "cat": "整張玻片辨識",
+      "img": "images/endocrine/o0040.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個腺體。",
+      "answers": [
+        "Pituitary gland",
+        "Pituitary",
+        "Hypophysis"
+      ],
+      "note": "同一張切片中可見深染、細胞較密集的腺垂體，以及淡染的神經垂體。",
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 4
+      }
+    },
+    {
+      "id": "endocrine-organ-thyroid",
+      "cat": "整張玻片辨識",
+      "img": "images/endocrine/organ-thyroid.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個腺體。",
+      "answers": [
+        "Thyroid gland",
+        "Thyroid"
+      ],
+      "note": "許多不同大小的濾泡內含均質膠體，濾泡壁由一層上皮細胞構成。",
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 10
+      }
+    },
+    {
+      "id": "endocrine-organ-parathyroid",
+      "cat": "整張玻片辨識",
+      "img": "images/endocrine/organ-parathyroid.jpg",
+      "prompt": "圖中可見兩種腺體。左上方深染、沒有膠體濾泡的區域屬於哪個腺體？",
+      "answers": [
+        "Parathyroid gland",
+        "Parathyroid",
+        "Parathyroid glands"
+      ],
+      "note": "副甲狀腺細胞緻密成群。右下方帶有膠體濾泡的是相鄰的甲狀腺。",
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 13
+      }
+    },
+    {
+      "id": "endocrine-organ-pineal",
+      "cat": "整張玻片辨識",
+      "img": "images/endocrine/o0084.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個腺體。",
+      "answers": [
+        "Pineal gland",
+        "Pineal body",
+        "Epiphysis cerebri"
+      ],
+      "note": "深染的腦砂（brain sand）是辨認松果體的線索。",
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 14
+      }
+    },
+    {
+      "id": "endocrine-organ-adrenal",
+      "cat": "整張玻片辨識",
+      "img": "images/endocrine/o0097.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個腺體。",
+      "answers": [
+        "Adrenal gland",
+        "Adrenal",
+        "Suprarenal gland"
+      ],
+      "note": "可由被膜向內看皮質。皮質中段淡染細胞呈放射狀索排列，再往內可見髓質。",
+      "source": {
+        "name": "內分泌 PPT",
+        "page": 17
       }
     }
   ]

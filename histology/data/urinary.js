@@ -1177,6 +1177,86 @@ addBank({
         ]
       ],
       "orderedAnswers": true
+    },
+    {
+      "id": "urinary-organ-kidney-cortex",
+      "cat": "整張玻片辨識",
+      "img": "images/urinary/ppt-13-2.jpg",
+      "prompt": "根據這張玻片的腎小管和腎小體分布，寫出它取自腎臟的哪個區域。",
+      "answers": [
+        "Renal cortex",
+        "Kidney cortex",
+        "Cortex of kidney",
+        "Cortex"
+      ],
+      "note": "腎小體和近、遠曲小管同時出現，是腎皮質的特徵。",
+      "source": {
+        "name": "泌尿系統 PPT",
+        "page": 13
+      }
+    },
+    {
+      "id": "urinary-organ-ureter",
+      "cat": "整張玻片辨識",
+      "img": "images/urinary/ppt-23-0.jpg",
+      "prompt": "根據整張橫切玻片，寫出這是哪一條管道。",
+      "answers": [
+        "Ureter"
+      ],
+      "note": "黏膜皺褶形成星形管腔，管腔由移行上皮襯裡，外圍可見厚的平滑肌。",
+      "source": {
+        "name": "泌尿系統 PPT",
+        "page": 23
+      }
+    },
+    {
+      "id": "urinary-organ-bladder",
+      "cat": "整張玻片辨識",
+      "img": "images/urinary/ppt-26-0.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個器官。",
+      "answers": [
+        "Urinary bladder",
+        "Bladder",
+        "Vesica urinaria"
+      ],
+      "note": "移行上皮下方可見粗大、交錯排列的平滑肌束，是膀胱逼尿肌。",
+      "source": {
+        "name": "泌尿系統 PPT",
+        "page": 26
+      }
+    },
+    {
+      "id": "urinary-organ-urethra",
+      "cat": "整張玻片辨識",
+      "img": [
+        "images/urinary/organ-urethra.jpg",
+        "images/urinary/organ-urethra-lining.jpg"
+      ],
+      "prompt": "綜合圖 1 的低倍切片和圖 2 的腔面上皮，寫出這是哪一條泌尿道。",
+      "answers": [
+        "Urethra",
+        "Female urethra"
+      ],
+      "note": "本張為女性尿道。圖 2 的腔面可見複層鱗狀上皮，可用來與移行上皮襯裡的輸尿管區分。",
+      "source": {
+        "name": "泌尿系統 PPT",
+        "page": 28
+      }
+    },
+    {
+      "id": "urinary-organ-penis",
+      "cat": "整張玻片辨識",
+      "img": "images/urinary/ppt-29-0.jpg",
+      "prompt": "根據這張低倍橫切玻片，寫出整張切片取自哪個器官。",
+      "answers": [
+        "Penis",
+        "Human penis"
+      ],
+      "note": "圖中可見成對的陰莖海綿體，以及包圍尿道腔的尿道海綿體。",
+      "source": {
+        "name": "泌尿系統 PPT",
+        "page": 29
+      }
     }
   ]
 });

@@ -729,7 +729,89 @@ addBank({
         "name": "期末 Anki",
         "card": 49
       }
+    },
+    {
+      "id": "male-organ-testis",
+      "cat": "整張玻片辨識",
+      "img": "images/male/organ-testis.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個器官。",
+      "answers": [
+        "Testis",
+        "Testes",
+        "Testicle",
+        "Testicles"
+      ],
+      "note": "切片可見許多生精小管的不同切面，管壁內有多層生殖細胞。",
+      "source": {
+        "name": "期末 Anki",
+        "card": 1
+      }
+    },
+    {
+      "id": "male-organ-epididymis",
+      "cat": "整張玻片辨識",
+      "img": "images/male/organ-epididymis.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個器官。",
+      "answers": [
+        "Epididymis",
+        "Duct of epididymis",
+        "Epididymal duct",
+        "Ductus epididymidis"
+      ],
+      "note": "附睪管的上皮腔面可見靜纖毛，管腔有大量精子。",
+      "source": {
+        "name": "期末 Anki",
+        "card": 33
+      }
+    },
+    {
+      "id": "male-organ-ductus-deferens",
+      "cat": "整張玻片辨識",
+      "img": "images/male/organ-ductus-deferens.jpg",
+      "prompt": "根據整張橫切玻片，寫出這是哪一條管道。",
+      "answers": [
+        "Ductus deferens",
+        "Vas deferens",
+        "Sperm duct"
+      ],
+      "note": "狹窄不規則的管腔，周圍包有非常厚的平滑肌。",
+      "source": {
+        "name": "期末 Anki",
+        "card": 35
+      }
+    },
+    {
+      "id": "male-organ-prostate",
+      "cat": "整張玻片辨識",
+      "img": "images/male/organ-prostate.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個腺體。",
+      "answers": [
+        "Prostate gland",
+        "Prostate"
+      ],
+      "note": "腺體分布在纖維肌性間質中，部分腺腔內可見呈同心層排列的前列腺小體（corpora amylacea）。",
+      "source": {
+        "name": "期末 Anki",
+        "card": 44
+      }
+    },
+    {
+      "id": "male-organ-seminal-vesicle",
+      "cat": "整張玻片辨識",
+      "img": "images/male/organ-seminal-vesicle.jpg",
+      "prompt": "根據整張玻片的組織特徵，寫出這張切片取自哪個腺體。",
+      "answers": [
+        "Seminal vesicle",
+        "Seminal vesicles",
+        "Seminal gland",
+        "Vesicular gland"
+      ],
+      "note": "外圍有肌層，腔面的黏膜高度分枝摺疊，切面可呈現許多相連的空隙。",
+      "source": {
+        "name": "期末 Anki",
+        "card": 45
+      }
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 });
