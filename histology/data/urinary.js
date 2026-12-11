@@ -1,7 +1,7 @@
 addBank({
   "id": "urinary",
   "title": "組織學玻片｜泌尿系統",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "questions": [
     {
       "id": "ur01",
@@ -788,15 +788,21 @@ addBank({
     {
       "id": "anki-urinary-06",
       "cat": "Anki 補充",
-      "img": "images/anki/urinary-06.jpg",
-      "prompt": "圖中標示的是哪一種血管構造？",
+      "img": "images/urinary/ppt-14-afferent-arteriole.jpg",
+      "marker": {
+        "x": 64.8,
+        "y": 68.2,
+        "from": 15
+      },
+      "prompt": "紅色箭頭指向腎小體血管極的哪一條小動脈？",
       "answers": [
         "Afferent arteriole",
         "Afferent arterioles"
       ],
+      "note": "原題來自期末 Anki 第 6 張。換用老師 PPT 第 14 頁右圖，可沿上方動脈的分支追到腎絲球。",
       "source": {
-        "name": "期末 Anki",
-        "card": 6
+        "name": "泌尿系統 PPT",
+        "page": 14
       }
     },
     {

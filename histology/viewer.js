@@ -239,5 +239,5 @@ window.Viewer = (() => {
     stage.addEventListener('wheel', e => { e.preventDefault(); zoom(s * Math.exp(-e.deltaY / 300), x, y); }, { passive: false });
   }
 
-  return { browse, quiz, reset };
+  return { browse, quiz, reset, isCorrect };
 })();

@@ -1,0 +1,73 @@
+// Fixed question IDs keep each practice paper consistent across attempts.
+const MOCK_EXAM_QUESTIONS = [
+  [
+    'fe40', 'ur09', 'anki-endocrine-16', 'anki-male-14', 'fe08',
+    'anki-male-40', 'ur07', 'en02', 'anki-female-34', 'anki-urinary-20',
+    'anki-female-33', 'anki-male-29', 'fe47', 'anki-male-39', 'anki-female-20',
+    'en04', 'anki-endocrine-13', 'en25', 'en32', 'ur32',
+    'anki-male-09', 'anki-urinary-28', 'ur14', 'anki-female-35', 'anki-female-40',
+  ],
+  [
+    'en10', 'anki-endocrine-34', 'ur21', 'anki-male-30', 'en21',
+    'fe44', 'anki-male-26', 'fe16', 'ur04', 'fe01',
+    'fe37', 'fe35', 'anki-male-24', 'en03', 'anki-urinary-19',
+    'ur16', 'anki-male-16', 'fe26', 'ur11', 'anki-female-09',
+    'anki-urinary-30', 'anki-female-25', 'anki-endocrine-30', 'anki-endocrine-12', 'anki-male-38',
+  ],
+  [
+    'en24', 'anki-endocrine-04', 'ur13', 'anki-endocrine-32', 'anki-female-07',
+    'anki-female-02', 'anki-endocrine-26', 'ur05', 'anki-female-37', 'ur37',
+    'anki-male-25', 'en07', 'fe14', 'anki-urinary-10', 'anki-male-36',
+    'anki-endocrine-21', 'anki-urinary-17', 'fe23', 'anki-male-31', 'anki-urinary-05',
+    'fe09', 'anki-male-04', 'anki-male-15', 'fe04', 'anki-female-13',
+  ],
+  [
+    'en31', 'anki-male-34', 'en14', 'fe05', 'ur01',
+    'anki-female-39', 'anki-male-46', 'anki-urinary-25', 'ur19', 'en12',
+    'fe13', 'ur31', 'anki-female-06', 'fe24', 'anki-female-28',
+    'anki-urinary-14', 'anki-male-08', 'anki-endocrine-33', 'ur15', 'anki-male-02',
+    'en19', 'anki-male-11', 'en28', 'anki-female-03', 'anki-female-05',
+  ],
+  [
+    'anki-male-41', 'anki-urinary-18', 'anki-female-32', 'ur08', 'anki-endocrine-19',
+    'fe11', 'fe42', 'anki-female-29', 'anki-female-01', 'anki-urinary-04',
+    'fe15', 'anki-male-01', 'fe45', 'anki-endocrine-18', 'anki-urinary-16',
+    'anki-male-42', 'ur22', 'en29', 'anki-endocrine-15', 'anki-urinary-07',
+    'anki-endocrine-08', 'fe27', 'en26', 'anki-male-21', 'anki-male-43',
+  ],
+  [
+    'anki-urinary-15', 'anki-male-28', 'anki-female-31', 'fe46', 'anki-urinary-11',
+    'fe39', 'anki-male-03', 'anki-female-24', 'anki-female-43', 'anki-male-27',
+    'ur17', 'anki-male-37', 'fe17', 'anki-female-38', 'en30',
+    'anki-endocrine-22', 'anki-endocrine-31', 'anki-male-33', 'anki-endocrine-05', 'ur12',
+    'anki-endocrine-20', 'fe18', 'anki-urinary-29', 'ur27', 'anki-endocrine-09',
+  ],
+  [
+    'ur29', 'en05', 'anki-urinary-27', 'anki-male-47', 'en23',
+    'anki-female-04', 'en22', 'ur26', 'fe41', 'anki-endocrine-02',
+    'fe29', 'fe43', 'anki-female-45', 'anki-male-12', 'anki-male-20',
+    'fe07', 'anki-male-35', 'ur33', 'anki-male-05', 'anki-female-19',
+    'anki-endocrine-35', 'anki-urinary-12', 'ur23', 'anki-endocrine-07', 'fe22',
+  ],
+  [
+    'fe20', 'anki-male-49', 'anki-female-42', 'anki-urinary-01', 'anki-urinary-26',
+    'anki-male-06', 'anki-female-16', 'ur30', 'anki-endocrine-11', 'anki-female-15',
+    'anki-endocrine-10', 'ur34', 'anki-endocrine-17', 'anki-male-18', 'anki-female-26',
+    'anki-male-23', 'anki-urinary-03', 'en06', 'anki-endocrine-29', 'fe10',
+    'anki-endocrine-24', 'anki-male-19', 'anki-female-47', 'anki-urinary-22', 'anki-female-18',
+  ],
+  [
+    'ur36', 'anki-female-10', 'en27', 'anki-male-45', 'anki-female-17',
+    'fe03', 'en33', 'fe19', 'en08', 'anki-female-46',
+    'anki-endocrine-23', 'en17', 'anki-male-13', 'anki-urinary-02', 'anki-male-44',
+    'anki-urinary-06', 'anki-female-22', 'anki-male-10', 'anki-urinary-08', 'anki-female-36',
+    'fe32', 'anki-endocrine-01', 'anki-urinary-09', 'ur10', 'anki-male-48',
+  ],
+  [
+    'anki-endocrine-27', 'anki-female-41', 'ur35', 'en20', 'anki-male-17',
+    'ur03', 'en15', 'anki-urinary-21', 'anki-endocrine-06', 'anki-male-22',
+    'fe25', 'anki-female-23', 'anki-endocrine-36', 'en01', 'anki-female-11',
+    'ur28', 'ur24', 'anki-female-12', 'en09', 'anki-male-32',
+    'anki-female-14', 'fe36', 'ur06', 'fe34', 'anki-male-07',
+  ],
+];

@@ -29,7 +29,7 @@
   const cats = bank => [...new Set(bank.questions.map(q => q.cat))];
 
   // 一張圖與定位標記
-  const pic = (q, k = 0) => {
+  const pic = (q, k = 0, number = q.no) => {
     const m = k === 0 ? q.marker : null;
     let marker = '';
     if (m?.outline) {
@@ -54,7 +54,7 @@
       const corners = 'M8 3H3V8 M18 3H23V8 M23 18V23H18 M8 23H3V18';
       marker += `<svg class="mark-label" style="left:${+m.label[0]}%;top:${+m.label[1]}%" viewBox="0 0 26 26" aria-hidden="true"><path class="target-halo" d="${corners}"/><path d="${corners}"/></svg>`;
     }
-    return `<span class="pic"><img src="${esc(q.imgs[k])}" alt="第 ${q.no} 題圖片" loading="lazy">${marker}</span>`;
+    return `<span class="pic"><img src="${esc(q.imgs[k])}" alt="第 ${number} 題圖片" loading="lazy">${marker}</span>`;
   };
   const answerHtml = q => `<p class="ans">${esc(q.answers[0])}</p>` +
     (q.answerGroups ? q.answerGroups.map((group, i) => group.length > 1
@@ -71,7 +71,7 @@
   function home() {
     document.title = '組織學三考複習題庫';
     app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p>
-      <div class="home-actions"><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button>
+      <div class="home-actions"><a class="mock-link" href="#/mock">全範圍模擬考</a><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button>
       <button type="button" id="clearWrong" aria-describedby="wrongSummary">清空全部錯題</button></div>
       <p id="wrongSummary" class="wrong-summary" role="status"></p></header>
       <main class="home">${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
@@ -305,8 +305,11 @@
     current = id;
     $$('dialog.setup').forEach(d => d.remove());
     Viewer.reset();
+    MockExams.reset();
     const bank = BANKS.find(b => b.id === id);
-    bank ? bankPage(bank) : home();
+    if (id === 'mock' || /^mock\/(?:[1-9]|10)$/.test(id)) MockExams.open(app, id);
+    else if (bank) bankPage(bank);
+    else home();
     scrollTo(0, 0);
   }
   addEventListener('hashchange', route);
