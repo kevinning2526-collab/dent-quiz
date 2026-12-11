@@ -20,11 +20,17 @@
   const bankFor = q => questionBanks.get(q);
   const bankName = bank => bank.title.split('｜').at(-1);
 
-  const wrongSet = bank => new Set(store.get('wrong:' + bank.id, []));
+  function wrongHistory(bank) {
+    const saved = store.get('wrong:' + bank.id, []);
+    return new Map(Array.isArray(saved) ? saved.map(id => [id, 'review']) : Object.entries(saved));
+  }
+  const wrongSet = bank => new Set([...wrongHistory(bank)].filter(([, status]) => status === 'review').map(([id]) => id));
   const setWrong = (bank, q, isWrong) => {
-    const s = wrongSet(bank);
-    isWrong ? s.add(q.id) : s.delete(q.id);
-    store.set('wrong:' + bank.id, [...s]);
+    const history = wrongHistory(bank);
+    const updated = isWrong ? 'review' : 'mastered';
+    if (history.get(q.id) === updated || (!isWrong && !history.has(q.id))) return;
+    history.set(q.id, updated);
+    store.set('wrong:' + bank.id, Object.fromEntries(history));
   };
   const cats = bank => [...new Set(bank.questions.map(q => q.cat))];
 
@@ -73,6 +79,7 @@
     app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p>
       <div class="home-actions"><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button>
       <a class="mock-link" href="#/mock">全範圍模擬考</a>
+      <a class="review-link" href="#/wrong">錯題庫</a>
       <button type="button" id="clearWrong" aria-describedby="wrongSummary">清空全部錯題</button></div>
       <p id="wrongSummary" class="wrong-summary" role="status"></p></header>
       <main class="home">${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
@@ -83,26 +90,86 @@
     const badges = $$('.bank .wrong-n');
     const summary = $('#wrongSummary'), clear = $('#clearWrong');
     const refreshWrongSummary = () => {
-      let total = 0;
+      let total = 0, mastered = 0;
       BANKS.forEach((bank, index) => {
-        const count = wrongSet(bank).size;
+        const history = wrongHistory(bank);
+        const count = [...history.values()].filter(status => status === 'review').length;
         badges[index].hidden = count === 0;
         badges[index].textContent = `錯題本 ${count} 題`;
-        total += count;
+        total += history.size;
+        mastered += history.size - count;
       });
-      summary.textContent = `錯題本共 ${total} 題`;
+      summary.textContent = `錯題本共 ${total} 題` + (mastered ? ` · 待複習 ${total - mastered} 題 · 已學會 ${mastered} 題` : '');
       clear.disabled = total === 0;
       return total;
     };
     clear.onclick = () => {
       const total = refreshWrongSummary();
-      if (!total || !confirm(`確定要清空這個瀏覽器上四個單元的 ${total} 筆錯題紀錄嗎？`)) return;
+      if (!total || !confirm(`確定要清空這個瀏覽器上四個單元的 ${total} 筆錯題紀錄嗎？待複習和已學會的題目都會移除。`)) return;
       BANKS.forEach(bank => store.set('wrong:' + bank.id, []));
       const remaining = refreshWrongSummary();
       summary.textContent = remaining ? `仍有 ${remaining} 筆錯題未清除` : '已清空全部錯題';
     };
     refreshWrongSummary();
     $('#randomQuiz').onclick = () => randomQuizDialog(refreshWrongSummary);
+  }
+
+  function wrongPage() {
+    document.title = '錯題庫｜組織學三考複習題庫';
+    let filter = 'all';
+    app.innerHTML = `<header class="top"><a class="back" href="#/">← 組織學三考複習題庫</a>
+      <h1>錯題庫</h1>
+      <div class="bank-tools">
+        <button type="button" data-review-filter="all"></button>
+        <button type="button" data-review-filter="review"></button>
+        <button type="button" data-review-filter="mastered"></button>
+        <button type="button" class="pri" id="retryWrong">重練待複習</button>
+      </div></header>
+      <p class="wrap review-empty" hidden></p>
+      <main class="cards" id="wrongCards"></main>`;
+    const filters = $$('[data-review-filter]');
+    const retry = $('#retryWrong');
+    const empty = $('.review-empty');
+    const cards = $('#wrongCards');
+
+    function refresh() {
+      const entries = BANKS.flatMap(bank => {
+        const history = wrongHistory(bank);
+        return bank.questions.filter(q => history.has(q.id)).map(q => ({ q, status: history.get(q.id) }));
+      });
+      const pending = entries.filter(entry => entry.status === 'review');
+      const learned = entries.filter(entry => entry.status === 'mastered');
+      const shown = filter === 'review' ? pending : filter === 'mastered' ? learned : [...pending, ...learned];
+      const counts = [entries.length, pending.length, learned.length];
+      filters.forEach((button, index) => {
+        const active = filter === button.dataset.reviewFilter;
+        button.textContent = `${['全部', '待複習', '已學會'][index]}（${counts[index]}）`;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+      retry.disabled = !pending.length;
+      retry.onclick = () => Viewer.quiz(null, randomOrder(pending.map(entry => entry.q)), refresh);
+      empty.hidden = !!shown.length;
+      empty.textContent = !entries.length ? '測驗答錯的題目會出現在這裡。'
+        : filter === 'mastered' ? '目前沒有標為已學會的題目。' : '目前沒有待複習的題目。';
+      cards.innerHTML = shown.map(({ q, status }, index) => `<article data-id="${esc(q.id)}" class="${status === 'mastered' ? 'is-mastered' : 'is-wrong'}">
+        <h2><span class="qid">${q.no}</span> ${esc(bankName(bankFor(q)))} <span class="review-status">${status === 'mastered' ? '已學會' : '待複習'}</span></h2>
+        <p class="prompt">${esc(q.prompt || '')}</p>
+        ${q.imgs.map((_, k) => `<button type="button" class="picbtn" data-k="${k}" data-entry="${index}" aria-label="放大圖片">${pic(q, k)}</button>`).join('')}
+        <details><summary>答案</summary>${answerHtml(q)}</details>
+        <button type="button" class="review-retry" data-entry="${index}">重做此題</button>
+      </article>`).join('');
+      cards.onclick = event => {
+        const button = event.target.closest('[data-entry]');
+        if (!button) return;
+        const index = Number(button.dataset.entry);
+        if (button.hasAttribute('data-k')) Viewer.browse(shown.map(entry => entry.q), index, null, Number(button.dataset.k));
+        else Viewer.quiz(null, [shown[index].q], refresh);
+      };
+    }
+
+    filters.forEach(button => button.onclick = () => { filter = button.dataset.reviewFilter; refresh(); });
+    refresh();
   }
 
   function bankPage(bank) {
@@ -309,6 +376,7 @@
     MockExams.reset();
     const bank = BANKS.find(b => b.id === id);
     if (id === 'mock' || /^mock\/(?:[1-9]|10)$/.test(id)) MockExams.open(app, id);
+    else if (id === 'wrong') wrongPage();
     else if (bank) bankPage(bank);
     else home();
     scrollTo(0, 0);

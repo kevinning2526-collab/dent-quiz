@@ -57,6 +57,7 @@ window.MockExams = (() => {
             <p class="mock-score">${score * pointsPerQuestion} 分 <small>／ ${questions.length * pointsPerQuestion} 分</small></p>
             <p>答對 ${score} 題 · 答錯 ${answered - score} 題 · 未作答 ${questions.length - answered} 題</p>
             <button type="button" id="mock-retry" class="pri">再做一遍</button>
+            <a class="review-link" href="#/wrong">查看錯題庫</a>
           </section>`
         : `<div class="mock-controls"><span id="mock-progress">已作答 ${answered} / ${questions.length}</span>
             <span class="mock-clock" id="mock-clock" role="timer" aria-label="剩餘時間"></span>
