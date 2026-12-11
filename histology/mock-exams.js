@@ -1,5 +1,4 @@
 window.MockExams = (() => {
-  const timedPapers = 5;
   const minutes = 13;
   const pointsPerQuestion = 4;
   const fallback = new Map();
@@ -32,17 +31,14 @@ window.MockExams = (() => {
     const byId = new Map(BANKS.flatMap(bank => bank.questions.map(q => [q.id, q])));
     const questions = MOCK_EXAM_QUESTIONS[number - 1].map(id => byId.get(id));
     const title = `全範圍模擬考第 ${number} 份`;
-    const timed = number <= timedPapers;
-    const mode = timed ? `${minutes} 分鐘` : '不限時';
     const header = `<header class="top"><a class="back" href="#/mock">← 全範圍模擬考</a>
-      <h1>${title}</h1><p class="sub">${questions.length} 題 · ${mode} · 英文作答</p></header>`;
+      <h1>${title}</h1><p class="sub">${questions.length} 題 · ${minutes} 分鐘 · 英文作答</p></header>`;
     document.title = title + '｜組織學三考複習題庫';
 
     let attempt = readAttempt(number, questions.length);
 
-    function start() {
-      const now = Date.now();
-      attempt = { deadline: timed ? now + minutes * 60_000 : null, answers: questions.map(() => ''), submitted: null };
+    function start(answers) {
+      attempt = { deadline: Date.now() + minutes * 60_000, answers, submitted: null };
       saveAttempt(number, attempt);
       showQuestions();
       app.querySelector('.mock-question h2').focus({ preventScroll: true });
@@ -63,7 +59,7 @@ window.MockExams = (() => {
             <button type="button" id="mock-retry" class="pri">再做一遍</button>
           </section>`
         : `<div class="mock-controls"><span id="mock-progress">已作答 ${answered} / ${questions.length}</span>
-            ${timed ? '<span class="mock-clock" id="mock-clock" role="timer" aria-label="剩餘時間"></span>' : ''}
+            <span class="mock-clock" id="mock-clock" role="timer" aria-label="剩餘時間"></span>
             <button type="button" class="pri" id="mock-submit">交卷並評分</button></div>`;
 
       app.innerHTML = header + `<main class="mock-paper">${status}
@@ -96,7 +92,7 @@ window.MockExams = (() => {
       };
 
       if (submitted) {
-        app.querySelector('#mock-retry').onclick = showIntro;
+        app.querySelector('#mock-retry').onclick = () => showIntro();
         return;
       }
       const clock = app.querySelector('#mock-clock');
@@ -125,7 +121,7 @@ window.MockExams = (() => {
       }
 
       function expired() {
-        return timed && Date.now() >= attempt.deadline;
+        return Date.now() >= attempt.deadline;
       }
 
       inputs.forEach((input, index) => {
@@ -139,40 +135,40 @@ window.MockExams = (() => {
       const submit = () => finish(expired() ? 'timeout' : 'manual');
       app.querySelector('#mock-submit').onclick = submit;
       app.querySelector('#mock-submit-end').onclick = submit;
-      const interval = timed ? setInterval(updateClock, 200) : null;
-      if (timed) document.addEventListener('visibilitychange', updateClock);
+      const interval = setInterval(updateClock, 200);
+      document.addEventListener('visibilitychange', updateClock);
       dispose = () => {
         clearInterval(interval);
-        if (timed) document.removeEventListener('visibilitychange', updateClock);
+        document.removeEventListener('visibilitychange', updateClock);
         if (magnifier.open) magnifier.close();
       };
-      if (timed) updateClock();
+      updateClock();
     }
 
-    function showIntro() {
+    function showIntro(resume = false) {
       app.innerHTML = header + `<main class="mock-paper"><section class="mock-result">
         <p>四個單元混合出題，每題 ${pointsPerQuestion} 分。開始後往下滑可查看全部 ${questions.length} 題。</p>
-        ${timed ? `<p>按開始即倒數 ${minutes} 分鐘。時間到會自動交卷並顯示分數。</p>` : '<p>作答完成後，按交卷查看分數。</p>'}
+        <p>按開始即倒數 ${minutes} 分鐘。時間到會自動交卷並顯示分數。</p>
+        ${resume ? '<p>先前的答案已保留，按開始後可以繼續作答。</p>' : ''}
         <button type="button" class="pri" id="mock-start">開始考試</button>
       </section></main>`;
-      app.querySelector('#mock-start').onclick = start;
+      app.querySelector('#mock-start').onclick = () => start(resume ? attempt.answers : questions.map(() => ''));
       window.scrollTo(0, 0);
     }
 
-    if (attempt) showQuestions();
-    else showIntro();
+    if (attempt && (attempt.submitted !== null || attempt.deadline !== null)) showQuestions();
+    else showIntro(!!attempt);
   }
 
   function showIndex(app) {
     document.title = '全範圍模擬考｜組織學三考複習題庫';
     app.innerHTML = `<header class="top"><a class="back" href="#/">← 組織學三考複習題庫</a>
       <h1>全範圍模擬考</h1><p class="sub">每份 25 題 · 涵蓋內分泌、泌尿、女性生殖、男性生殖</p></header>
-      <main class="mock-index wrap">${[true, false].map(timed => `<section>
-        <h2>${timed ? `計時考卷 · ${minutes} 分鐘` : '不限時考卷'}</h2>
+      <main class="mock-index wrap"><section>
+        <h2>計時考卷 · 每份 ${minutes} 分鐘</h2>
         <div class="mock-list">${MOCK_EXAM_QUESTIONS.map((_, index) => index + 1)
-          .filter(number => (number <= timedPapers) === timed)
           .map(number => `<a class="mock-option" href="#/mock/${number}">第 ${number} 份</a>`).join('')}</div>
-      </section>`).join('')}</main>`;
+      </section></main>`;
   }
 
   return { open, reset };

@@ -71,7 +71,8 @@
   function home() {
     document.title = '組織學三考複習題庫';
     app.innerHTML = `<header class="top homehead"><div class="home-label">牙醫系複習題庫</div><h1>組織學三考複習題庫</h1><p class="sub">選擇系統，依題幹辨認圖中的目標，並以英文作答。</p>
-      <div class="home-actions"><a class="mock-link" href="#/mock">全範圍模擬考</a><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button>
+      <div class="home-actions"><button type="button" id="randomQuiz" class="pri">英文作答 · 隨機測驗</button>
+      <a class="mock-link" href="#/mock">全範圍模擬考</a>
       <button type="button" id="clearWrong" aria-describedby="wrongSummary">清空全部錯題</button></div>
       <p id="wrongSummary" class="wrong-summary" role="status"></p></header>
       <main class="home">${BANKS.some(b => b.sample) ? sampleBanner : ''}<div class="banks">${BANKS.map(b => {
