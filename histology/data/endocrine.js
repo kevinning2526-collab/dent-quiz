@@ -532,11 +532,14 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0097.jpg",
       "marker": {
-        "x": 11.9,
-        "y": 92.1,
-        "from": 218
+        "guide": [
+          { "d": "M19.6,89.7 L19,93.5 M18.7,90.8 L19.6,89.7 L20.1,91 M18.5,92.2 L19,93.5 L19.9,92.4", "dashed": false },
+          { "d": "M44,92.6 L43.7,96.6 M43.2,93.8 L44,92.6 L44.6,93.9 M43.1,95.3 L43.7,96.6 L44.5,95.4", "dashed": false },
+          { "d": "M58.8,94.6 L58.5,98 M58,95.6 L58.8,94.6 L59.4,95.8 M57.9,96.8 L58.5,98 L59.3,96.9", "dashed": false }
+        ],
+        "color": "black"
       },
-      "prompt": "箭頭指向包覆腎上腺的哪個構造？",
+      "prompt": "雙向箭頭各自跨在同一個外層構造上。這個包覆腎上腺的構造叫什麼？",
       "answers": [
         "Capsule"
       ],
@@ -554,11 +557,12 @@ addBank({
           {
             "d": "M42,77 L42,91 M40.9,79 L42,77 L43.1,79 M40.9,89 L42,91 L43.1,89",
             "dashed": false
-          }
+          },
+          { "d": "M57,78 L55.5,93 M55.7,79.8 L57,78 L57.9,80.2 M54.6,90.8 L55.5,93 L56.8,91.2", "dashed": false }
         ],
         "color": "black"
       },
-      "prompt": "雙向箭頭所跨的範圍是腎上腺皮質的哪一層？",
+      "prompt": "兩個雙向箭頭所跨的是腎上腺皮質的同一層。這是哪一層？",
       "answers": [
         "Zona glomerulosa"
       ],
@@ -576,11 +580,12 @@ addBank({
           {
             "d": "M42,38 L42,77 M40.9,40 L42,38 L43.1,40 M40.9,75 L42,77 L43.1,75",
             "dashed": false
-          }
+          },
+          { "d": "M60.2,43 L57,78 M58.9,44.8 L60.2,43 L61.1,45.2 M56.1,75.8 L57,78 L58.3,76.2", "dashed": false }
         ],
         "color": "black"
       },
-      "prompt": "雙向箭頭所跨的範圍是腎上腺皮質的哪一層？",
+      "prompt": "兩個雙向箭頭所跨的是腎上腺皮質的同一層。這是哪一層？",
       "answers": [
         "Zona fasciculata"
       ],
@@ -598,11 +603,12 @@ addBank({
           {
             "d": "M42,16 L42,38 M40.9,18 L42,16 L43.1,18 M40.9,36 L42,38 L43.1,36",
             "dashed": false
-          }
+          },
+          { "d": "M62.2,27.8 L60.2,43 M60.9,29.6 L62.2,27.8 L63.1,30 M59.3,40.8 L60.2,43 L61.5,41.2", "dashed": false }
         ],
         "color": "black"
       },
-      "prompt": "雙向箭頭所跨的範圍是腎上腺皮質的哪一層？",
+      "prompt": "兩個雙向箭頭所跨的是腎上腺皮質的同一層。這是哪一層？",
       "answers": [
         "Zona reticularis"
       ],
@@ -619,7 +625,14 @@ addBank({
         "x": 61,
         "y": 12,
         "from": 0,
-        "region": true
+        "region": true,
+        "guide": [
+          {
+            "d": "M1,4 L6,4.5 L12,6 L17,9 L21,9.5 L25,9.2 L30,10 L36,12 L42.5,16.2 L49,19.5 L55,22.5 Q60,24 63.5,29 L68,36 Q76.5,48 74,60 Q73.8,64 75.6,66 L74.8,71.5 L83,60 L91,51.5 L96.5,47.5 L99,48",
+            "dashed": true
+          }
+        ],
+        "color": "black"
       },
       "prompt": "粗箭頭指向的是腎上腺的哪個區域？",
       "answers": [
@@ -636,11 +649,13 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0100.jpg",
       "marker": {
-        "x": 73.2,
-        "y": 19.8,
-        "from": 40
+        "pointers": [
+          { "x": 18.3, "y": 7.5, "from": 38 },
+          { "x": 72.9, "y": 19.4, "from": 207 }
+        ],
+        "color": "red"
       },
-      "prompt": "箭頭指向的是哪一種血管？",
+      "prompt": "兩個箭頭指向同一類血管。這是哪一種血管？",
       "answers": [
         "Capillary",
         "Capillaries"
@@ -655,12 +670,12 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0101.jpg",
       "marker": {
-        "x": 72,
-        "y": 19,
-        "from": 331,
-        "region": true
+        "guide": [
+          { "d": "M72,15 V23 M68,17 L76,21 M68,21 L76,17", "dashed": false }
+        ],
+        "color": "black"
       },
-      "prompt": "粗箭頭指向腎上腺髓質中哪一條血管的管腔？",
+      "prompt": "星號標在腎上腺髓質中哪一條血管的管腔內？",
       "answers": [
         "Medullary vein"
       ],
@@ -674,11 +689,13 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0101.jpg",
       "marker": {
-        "x": 56.9,
-        "y": 30.5,
-        "from": 270
+        "guide": [
+          { "d": "M56.6,27.4 L54.7,34.1 M55.4,28.7 L56.6,27.4 L57.1,29.3 M54.2,32.2 L54.7,34.1 L55.9,32.8", "dashed": false },
+          { "d": "M74.8,32.2 L73.3,37.7 M73.6,33.5 L74.8,32.2 L75.3,34 M72.8,35.9 L73.3,37.7 L74.5,36.4", "dashed": false }
+        ],
+        "color": "black"
       },
-      "prompt": "箭頭指向的是哪一種肌肉組織？",
+      "prompt": "雙向箭頭跨過髓質靜脈管壁中兩處肌束。這是哪一種肌肉組織？",
       "answers": [
         "Smooth muscle"
       ],
@@ -692,11 +709,14 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0101.jpg",
       "marker": {
-        "x": 90.4,
-        "y": 35.5,
-        "from": 270
+        "pointers": [
+          { "x": 53.8, "y": 26.5, "from": 290 },
+          { "x": 83.2, "y": 35.1, "from": 250 },
+          { "x": 90.7, "y": 35.4, "from": 290 }
+        ],
+        "color": "black"
       },
-      "prompt": "箭頭指向血管腔面的一層細胞。這一層的專有名稱是什麼？",
+      "prompt": "箭頭指向血管腔面一層扁平細胞的細胞核。這一層叫什麼？",
       "answers": [
         "Endothelium"
       ],
@@ -710,11 +730,13 @@ addBank({
       "cat": "Adrenal gland",
       "img": "images/endocrine/o0101.jpg",
       "marker": {
-        "x": 51,
-        "y": 57,
-        "from": 38
+        "guide": [
+          { "d": "M34,41 H51 V55 H34 Z", "dashed": true },
+          { "d": "M65,44 H82 V58 H65 Z", "dashed": true }
+        ],
+        "color": "yellow"
       },
-      "prompt": "箭頭指出腎上腺髓質內的一群細胞。這些是什麼細胞？",
+      "prompt": "黃色虛線框標出腎上腺髓質中的兩處細胞群。這些是什麼細胞？",
       "answers": [
         "Chromaffin cell",
         "Chromaffin cells"
@@ -727,11 +749,14 @@ addBank({
     {
       "id": "en33",
       "cat": "Adrenal gland",
-      "img": "images/endocrine/o0101.jpg",
+      "img": "images/endocrine/adrenal-lipofuscin-detail.jpg",
       "marker": {
-        "x": 16.2,
-        "y": 97.8,
-        "from": 285
+        "pointers": [
+          { "x": 15.4, "y": 35.1, "from": 157 },
+          { "x": 52.7, "y": 43.8, "from": 320 },
+          { "x": 80.9, "y": 43.2, "from": 334 },
+          { "x": 73.5, "y": 86.4, "from": 299 }
+        ]
       },
       "prompt": "箭頭指向的是哪一種細胞內色素？",
       "answers": [
@@ -1173,8 +1198,17 @@ addBank({
     {
       "id": "anki-endocrine-28",
       "cat": "Anki 補充",
-      "img": "images/anki/endocrine-28.jpg",
-      "prompt": "圖中斜線由外緣延伸至分界線，標示的是腎上腺的哪個區域？",
+      "img": "images/endocrine/o0094.jpg",
+      "marker": {
+        "guide": [
+          {
+            "d": "M34,81 L53,27 M50.8,29.4 L53,27 L53.7,31 M33.3,77 L34,81 L36.2,78.6",
+            "dashed": false
+          }
+        ],
+        "color": "black"
+      },
+      "prompt": "雙向箭頭所跨的範圍是腎上腺的哪個區域？",
       "answers": [
         "Cortex",
         "Adrenal cortex"
@@ -1323,8 +1357,15 @@ addBank({
     {
       "id": "anki-endocrine-36",
       "cat": "Anki 補充",
-      "img": "images/anki/endocrine-36.jpg",
-      "prompt": "粗箭頭所指的腎上腺髓質區域中，主要的內分泌細胞叫什麼？",
+      "img": "images/endocrine/o0097.jpg",
+      "marker": {
+        "guide": [
+          { "d": "M55,5 H64 V17 H55 Z", "dashed": true },
+          { "d": "M81,23 H90 V35 H81 Z", "dashed": true }
+        ],
+        "color": "yellow"
+      },
+      "prompt": "黃色虛線框標出腎上腺髓質中兩處內分泌細胞群。這些細胞叫什麼？",
       "answers": [
         "Chromaffin cell",
         "Chromaffin cells"

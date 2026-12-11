@@ -177,6 +177,7 @@ article.is-wrong { border-left: 4px solid #a95540; }
 .mark-fine{width:clamp(18px,8%,40px);margin-top:0}
 .mark-fine svg{fill:#ffed00;stroke:#241729;stroke-width:2.6}
 .mark-fine[data-color="black"] svg{fill:#141218;stroke:#fff}
+.mark-fine[data-color="red"] svg{fill:#d91532;stroke:#fff}
 .mark-outline{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;--ink:#ffed00;--halo:#232022}
 .mark-outline[data-color="black"]{--ink:#141218;--halo:#fff}
 .mark-outline polygon{fill:none;stroke:var(--ink);stroke-width:3.4px;stroke-dasharray:7px 5px;stroke-linejoin:round;vector-effect:non-scaling-stroke}
