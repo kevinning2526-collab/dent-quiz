@@ -370,12 +370,12 @@ addBank({
         "y": 68.9,
         "from": 90
       },
-      "prompt": "箭頭指向的是哪一種甲狀腺細胞？",
+      "prompt": "箭頭指向濾泡旁的一群細胞。這群甲狀腺細胞的名稱是什麼？",
       "answers": [
-        "Parafollicular cell",
         "Parafollicular cells",
-        "C cell",
-        "C cells"
+        "Parafollicular cell",
+        "C cells",
+        "C cell"
       ],
       "source": {
         "name": "內分泌 PPT",

@@ -935,15 +935,21 @@ addBank({
     {
       "id": "anki-urinary-16",
       "cat": "Anki 補充",
-      "img": "images/anki/urinary-16.jpg",
-      "prompt": "圖中標示的是哪一種管道？",
+      "img": "images/urinary/ppt-13-2.jpg",
+      "prompt": "黃色虛線圈標示的是哪一段腎小管？",
       "answers": [
         "Proximal convoluted tubule"
       ],
       "source": {
-        "name": "期末 Anki",
-        "card": 16
-      }
+        "name": "泌尿系統 PPT",
+        "page": 13
+      },
+      "marker": {
+        "outline": "40.9,12.1 42.3,9.6 44.2,8.5 46.2,9.1 47.8,11.6 48.6,14.8 48.0,17.7 47.2,21.1 45.7,23.8 43.8,24.9 42.0,23.1 40.9,19.9 40.5,16.1",
+        "color": "yellow",
+        "compact": true
+      },
+      "note": "原題來自期末 Anki 第 16 張。換用老師 PPT 第 13 頁標為 PC 的近曲小管。"
     },
     {
       "id": "anki-urinary-17",
@@ -964,15 +970,21 @@ addBank({
     {
       "id": "anki-urinary-18",
       "cat": "Anki 補充",
-      "img": "images/anki/urinary-18.jpg",
-      "prompt": "圖中標示的是哪一種管道？",
+      "img": "images/urinary/ppt-13-2.jpg",
+      "prompt": "黃色虛線圈標示的是哪一段腎小管？",
       "answers": [
         "Distal convoluted tubule"
       ],
       "source": {
-        "name": "期末 Anki",
-        "card": 18
-      }
+        "name": "泌尿系統 PPT",
+        "page": 13
+      },
+      "marker": {
+        "outline": "66.9,59.8 68.6,58.2 70.6,58.2 72.2,60.0 73.0,63.5 73.1,66.7 72.3,70.8 70.6,73.8 68.6,75.8 66.6,76.1 65.1,73.8 64.6,70.8 64.9,67.1 65.6,63.6",
+        "color": "yellow",
+        "compact": true
+      },
+      "note": "原題來自期末 Anki 第 18 張。換用老師 PPT 第 13 頁標為 DC 的遠曲小管。"
     },
     {
       "id": "anki-urinary-19",
