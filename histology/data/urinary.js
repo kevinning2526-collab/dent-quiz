@@ -399,9 +399,10 @@ addBank({
       "cat": "腎臟",
       "img": "images/urinary/ppt-21-0.jpg",
       "marker": {
-        "x": 16.2,
-        "y": 20.3,
-        "from": 25
+        "pointers": [
+          { "x": 17.1, "y": 21.4, "from": 225 }
+        ],
+        "color": "black"
       },
       "prompt": "箭頭指向的是哪一種上皮細胞？",
       "answers": [
