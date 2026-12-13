@@ -827,7 +827,9 @@ addBank({
       "img": "images/anki/urinary-08.jpg",
       "prompt": "圖中標示的是哪一種管道？",
       "answers": [
-        "Distal convoluted tubule"
+        "Proximal convoluted tubule/duct",
+        "Proximal convoluted tubule",
+        "Proximal convoluted duct"
       ],
       "source": {
         "name": "期末 Anki",
